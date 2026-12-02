@@ -2,13 +2,19 @@
 공연장 공식 일정 보완 수집기
 
 1) 롯데콘서트홀
-   - 1차: https://www.lotteconcerthall.com/product/ko/performance/year
-   - GitHub Actions에서 롯데 WAF/TLS가 막히면 Jina Reader를 통한 동일 공식 URL
-     읽기를 보조 경로로 사용한다.
-   - 서울시향 공식 일정도 보조 소스로 사용하여 롯데콘서트홀 공연을 보완한다.
-     특히 2026-11-26 / 11-27 '얍 판 츠베덴의 말러 교향곡 4번'을 놓치지 않는다.
+   - 연간일정 페이지(https://www.lotteconcerthall.com/product/ko/performance/year)는
+     목록을 화면에 그리기 전 JSON("Schedule": [...])으로 HTML 안에 담아 보낸다.
+     올해 일정은 이 JSON을 그대로 읽고, 다음 해 일정은 페이지가 쓰는 검색 API
+     (/api/historyBack/create → /product/performance/year/search?q=)로 받는다.
+   - 롯데 공식 일정을 못 받았을 때만 서울시향 공식 일정으로 보완한다.
 
-2) 고양아람누리
+2) 예술의전당
+   - 연간일정 페이지가 쓰는 /site/main/program/schedule_year_ajax 를 직접 호출한다.
+     (CATEGORY_PRIMARY=2 음악당, 3 오페라하우스. 전시장은 제외)
+   - 음악당 공연은 클래식으로 보고, 오페라하우스 공연은 오페라/발레/무용 키워드가
+     있는 것만 남긴다.
+
+3) 고양아람누리
    - 공식 공연목록 https://www.artgy.or.kr/PF/PF0201L.aspx
    - 목록 자체의 텍스트를 읽어 아람누리만 추출한다.
    - 상세 페이지를 전부 순회하는 방식은 사용하지 않는다.
@@ -18,19 +24,20 @@
 
 import html
 import json
+import os
 import re
 import subprocess
 import sys
 from datetime import date, timedelta, datetime
 from difflib import SequenceMatcher
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import quote, urlencode, urljoin
 from urllib.request import Request, urlopen
 
 OUT = Path("data/venue_schedules.json")
 KOPIS_JSON = Path("data/performances.json")
 ORGANIZER_TYPE = "venue_schedule_official_organizer"
-LOOKAHEAD_DAYS = 180
+LOOKAHEAD_DAYS = 400  # 연간 일정이므로 다음 해 일정까지 넉넉히
 TIMEOUT = 30
 
 HEADERS = {
@@ -43,7 +50,13 @@ HEADERS = {
     "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.8",
 }
 
-LOTTE_YEAR = "https://www.lotteconcerthall.com/product/ko/performance/year"
+LOTTE_BASE = "https://www.lotteconcerthall.com"
+LOTTE_YEAR = LOTTE_BASE + "/product/ko/performance/year"
+LOTTE_KEY_API = LOTTE_BASE + "/api/historyBack/create"
+LOTTE_SEARCH_API = LOTTE_BASE + "/product/performance/year/search?q="
+SAC_BASE = "https://www.sac.or.kr"
+SAC_YEAR_AJAX = SAC_BASE + "/site/main/program/schedule_year_ajax"
+SAC_YEAR_PAGE = SAC_BASE + "/site/main/program/schedule_year"
 GOYANG_LIST = "https://www.artgy.or.kr/PF/PF0201L.aspx"
 SEOUL_PHIL_HOME = "https://www.seoulphil.or.kr/"
 SEOUL_PHIL_SEASON = "https://www.seoulphil.or.kr/srvc/bbs/1/detail?dynmPstNo=1186"
@@ -288,51 +301,228 @@ def collect_goyang(lo, hi):
     return list(items.values()), bool(success)
 
 
+def http(url, data=None, accept_json=False):
+    """GET/POST 요청. urllib 실패 시 curl로 한 번 더 시도한다 (Jina 경유 없음)."""
+    headers = dict(HEADERS)
+    if accept_json:
+        headers["Accept"] = "application/json, text/plain, */*"
+        headers["X-Requested-With"] = "XMLHttpRequest"
+    body = urlencode(data).encode() if data is not None else None
+    errors = []
+    try:
+        req = Request(url, data=body, headers=headers)
+        with urlopen(req, timeout=TIMEOUT) as r:
+            raw = r.read()
+            return raw.decode(r.headers.get_content_charset() or "utf-8", "ignore")
+    except Exception as e:
+        errors.append(f"urllib:{e}")
+    cmd = ["curl", "-L", "--http1.1", "--compressed", "--connect-timeout", "15",
+           "--max-time", str(TIMEOUT), "-sS", "-A", HEADERS["User-Agent"]]
+    if accept_json:
+        cmd += ["-H", "Accept: application/json", "-H", "X-Requested-With: XMLHttpRequest"]
+    if data is not None:
+        for k, v in data.items():
+            cmd += ["--data-urlencode", f"{k}={v}"]
+    cmd.append(url)
+    try:
+        cp = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8",
+                            errors="ignore", timeout=TIMEOUT + 8)
+        if cp.returncode == 0 and cp.stdout.strip():
+            return cp.stdout
+        errors.append(f"curl:{cp.returncode}:{cp.stderr.strip()[:120]}")
+    except Exception as e:
+        errors.append(f"curl:{e}")
+    raise RuntimeError(" | ".join(errors))
+
+
+def abs_url(base, path):
+    if not path:
+        return ""
+    if path.startswith("http"):
+        return path
+    return base + quote(path, safe="/%?=&.-_~")
+
+
+def hall_label(venue, hall):
+    """KOPIS와 같은 시설명 표기로 맞춘다 (화면의 홀 필터가 하나로 묶이도록)."""
+    hall = clean(hall)
+    if venue == "예술의전당":
+        h = hall.replace("IBK기업은행챔버홀", "IBK챔버홀").replace(" ", "")
+        h = {"CJ토월극장": "CJ 토월극장"}.get(h, h)
+        return f"예술의전당 [서울] ({h})" if h else "예술의전당"
+    if venue == "롯데콘서트홀":
+        return f"롯데콘서트홀 ({hall or '롯데콘서트홀'})"
+    return venue
+
+
+def classify(title, venue_says_classical):
+    """
+    (장르, 확인여부) 반환. 클래식/무용이 아니면 (None, False).
+    venue_says_classical: 공연장이 직접 '클래식'으로 분류했거나 음악당 공연인 경우.
+    """
+    if "공연취소" in (title or "").replace(" ", ""):
+        return None, False
+    g = genre(title)
+    if g:
+        return g, True
+    t = (title or "").lower()
+    if venue_says_classical and not any(k in t for k in NON_CLASSICAL_KEYS):
+        return "실내악·독주", True
+    return None, False
+
+
+def lotte_period_dates(day):
+    """Period '13, 15, 18' 처럼 같은 달 안의 여러 회차를 YYYYMMDD 목록으로."""
+    begin = norm_date(day.get("PlayBeginDate"))
+    end = norm_date(day.get("PlayEndDate")) or begin
+    if not begin:
+        return []
+    ym = begin[:6]
+    out = []
+    for part in re.split(r"[,\s]+", str(day.get("Period") or "")):
+        m = re.fullmatch(r"(\d{1,2})(?:[~\-](\d{1,2}))?", part)
+        if not m:
+            continue
+        a = int(m.group(1))
+        b = int(m.group(2) or a)
+        for d in range(a, b + 1):
+            out.append(f"{ym}{d:02d}")
+    out = sorted({d for d in out if begin <= d <= end})
+    return out or sorted({begin, end})
+
+
+def lotte_schedule_from_html(raw):
+    i = raw.find('"Schedule":')
+    if i < 0:
+        raise ValueError("연간일정 JSON(Schedule)을 찾지 못함")
+    sched, _ = json.JSONDecoder().raw_decode(raw[i + len('"Schedule":'):])
+    return sched
+
+
+def lotte_schedule_for_year(year):
+    filt = {"Year": year, "Categories": None, "Category": 1469,
+            "ProductionTypeID": 0, "TheaterID": None, "SearchText": None}
+    res = json.loads(http(LOTTE_KEY_API, {"value": json.dumps(filt)}, accept_json=True))
+    if res.get("Code") != 0 or not res.get("Tag"):
+        raise ValueError(f"검색 키 발급 실패: {res}")
+    data = json.loads(http(LOTTE_SEARCH_API + res["Tag"], accept_json=True))
+    return data.get("Schedule") or []
+
+
+LOTTE_DROP_GENRES = {"대중음악", "뮤지컬", "재즈", "국악", "크로스오버", "행사", "마스터클래스", "뉴에이지"}
+
+
 def collect_lotte_year(lo, hi):
     items = {}
-    try:
-        raw = fetch(LOTTE_YEAR, jina=True)
-    except Exception as e:
-        print(f"[WARN] 롯데 연간 일정 실패: {e}", file=sys.stderr)
-        return [], False
+    years = sorted({int(lo[:4]), int(hi[:4])})
+    ok_years = 0
+    this_year = date.today().year
 
-    lines = text_lines(raw)
-    success = bool(lines)
-
-    for i, line in enumerate(lines):
-        dates = normalize_date_line(line)
-        if not dates:
+    for y in years:
+        try:
+            if y == this_year:
+                sched = lotte_schedule_from_html(http(LOTTE_YEAR))
+            else:
+                sched = lotte_schedule_for_year(y)
+        except Exception as e:
+            print(f"[WARN] 롯데 {y}년 연간 일정 실패: {e}", file=sys.stderr)
             continue
+        ok_years += 1
 
-        valid = [d for d in dates if lo <= d <= hi]
-        if not valid:
+        for month in sched:
+            for day in month.get("Days") or []:
+                gname = day.get("GenreName") or ""
+                if gname in LOTTE_DROP_GENRES:
+                    continue
+                title = clean(day.get("Title"))
+                g, verified = classify(title, gname in ("클래식", "무용"))
+                if gname == "무용" and g:
+                    g = "발레·무용"
+                if not g:
+                    continue
+                dates = [d for d in lotte_period_dates(day) if lo <= d <= hi]
+                if not dates:
+                    continue
+                url = day.get("DetailsUrl") or LOTTE_YEAR
+                item = make_item("롯데콘서트홀", title, dates[0], dates[-1], url,
+                                 specific_dates=dates if len(dates) > 1 else [])
+                item["facility_name"] = hall_label("롯데콘서트홀", day.get("Place"))
+                item["genre"] = g
+                item["classical_verified"] = verified
+                item["production_type"] = day.get("ProductionTypeName") or ""
+                item["poster"] = abs_url(LOTTE_BASE, day.get("ImageUrl"))
+                item["booking_links"] = [{"name": "롯데콘서트홀", "url": url}]
+                items[item["id"]] = item
+
+    print(f"[롯데콘서트홀] 공식 연간 일정 {len(items)}건 ({ok_years}/{len(years)}개 연도 성공)")
+    return list(items.values()), ok_years == len(years)
+
+
+SAC_ROW = re.compile(r"<tr\b[^>]*>(.*?)</tr>", re.S)
+
+
+def parse_sac_rows(raw):
+    rows = []
+    for m in SAC_ROW.finditer(raw):
+        r = m.group(1)
+        sn = re.search(r"show_view\?SN=(\d+)", r)
+        title = re.search(r'class="pc-program-subject"[^>]*>(.*?)</span>', r, re.S)
+        when = re.search(r'class="mobile-place"[^>]*>(.*?)</div>', r, re.S)
+        place = re.search(r'<td class="place"[^>]*>(.*?)</td>', r, re.S)
+        if not (sn and title and when):
             continue
+        img = re.search(r'<img src="([^"]+)"', r)
+        status = re.search(r'class="go-ticket".*?>([^<]+)</a>', r, re.S)
+        rows.append({
+            "sn": sn.group(1),
+            # 제목에 '<모차르트!>'처럼 꺾쇠가 그대로 들어 있으므로 실제 HTML 태그만 지운다
+            "title": clean(re.sub(r"</?(?:br|b|i|em|strong|span|a|font)\b[^>]*>", " ", title.group(1), flags=re.I)),
+            "dates": normalize_date_line(when.group(1)),
+            "place": clean(re.sub(r"<[^>]+>", "", place.group(1))) if place else "",
+            "image": img.group(1) if img else "",
+            "status": clean(status.group(1)) if status else "",
+        })
+    return rows
 
-        neighborhood = " ".join(lines[i:min(i + 5, len(lines))])
-        if "롯데콘서트홀" not in neighborhood and "LOTTE Concert Hall" not in neighborhood:
-            continue
 
-        title = candidate_title(lines, i)
-        if not title:
-            continue
-
-        # Skip page navigation/header text.
-        if title in IGNORE_LINES or "연간 일정" in title:
-            continue
-
-        item = make_item(
-            "롯데콘서트홀",
-            title,
-            min(valid),
-            max(valid),
-            LOTTE_YEAR,
-            neighborhood,
-            specific_dates=valid if len(valid) > 1 else [],
-        )
-        items[item["id"]] = item
-
-    print(f"[롯데콘서트홀] 공식 연간 일정 {len(items)}건")
-    return list(items.values()), success
+def collect_sac(lo, hi):
+    """예술의전당 연간일정 (음악당 + 오페라하우스)."""
+    items = {}
+    calls = ok = 0
+    for y in sorted({int(lo[:4]), int(hi[:4])}):
+        for cat, hall_classical in (("2", True), ("3", False)):
+            calls += 1
+            url = f"{SAC_YEAR_AJAX}?searchYear={y}&CATEGORY_PRIMARY={cat}"
+            try:
+                rows = parse_sac_rows(http(url))
+            except Exception as e:
+                print(f"[WARN] 예술의전당 {y}년 분류{cat} 실패: {e}", file=sys.stderr)
+                continue
+            if not rows:
+                print(f"[WARN] 예술의전당 {y}년 분류{cat}: 0행 (구조 변경 가능성)", file=sys.stderr)
+                continue
+            ok += 1
+            for row in rows:
+                if not row["dates"] or "취소" in row["status"]:
+                    continue
+                start, end = row["dates"][0], row["dates"][-1]
+                if not overlap(start, end, lo, hi):
+                    continue
+                g, verified = classify(row["title"], hall_classical)
+                if not g:
+                    continue
+                link = f"{SAC_BASE}/site/main/show/show_view?SN={row['sn']}"
+                item = make_item("예술의전당", row["title"], start, end, link)
+                item["id"] = f"예술의전당:SN{row['sn']}"
+                # 여러 홀을 쓰는 공연은 첫 번째 홀로 표기
+                item["facility_name"] = hall_label("예술의전당", row["place"].split(",")[0])
+                item["genre"] = g
+                item["classical_verified"] = verified
+                item["poster"] = abs_url(SAC_BASE, row["image"])
+                item["booking_links"] = [{"name": "예술의전당", "url": link}]
+                items[item["id"]] = item
+    print(f"[예술의전당] 공식 연간 일정 {len(items)}건 ({ok}/{calls}개 요청 성공)")
+    return list(items.values()), ok == calls
 
 
 def add_seoul_phil_lotte(items, lo, hi):
@@ -467,6 +657,11 @@ def repair_known_schedule_errors(items):
     # venue + 날짜 + 정규화 제목을 기준으로 하나만 남긴다.
     dedup = {}
     for p in repaired:
+        # 공연장 공식 일정은 공연 단위 id가 있으므로 날짜별로 쪼개지 않는다.
+        # (예: 오페라 4회 공연이 카드 4장으로 나뉘지 않도록)
+        if p.get("source_type") != ORGANIZER_TYPE:
+            dedup.setdefault(("id", p.get("id")), p)
+            continue
         actual_dates = p.get("specific_dates") or [p.get("start_date")]
         for d in actual_dates:
             key = (p.get("venue", ""), norm_date(d), norm_title(p.get("name", "")))
@@ -572,6 +767,12 @@ def same_title(a, b):
     return SequenceMatcher(None, ca, cb).ratio() >= 0.75
 
 
+def hall_key(facility_name):
+    m = re.search(r"\(([^()]*)\)\s*$", facility_name or "")
+    h = (m.group(1) if m else "").replace(" ", "").replace("기업은행", "")
+    return h.lower()
+
+
 def dedupe_items(items):
     """
     같은 공연장 + 날짜가 겹치고 제목이 비슷하면 같은 공연으로 보고 하나만 남긴다.
@@ -582,7 +783,8 @@ def dedupe_items(items):
     if KOPIS_JSON.exists():
         try:
             for k in json.loads(KOPIS_JSON.read_text(encoding="utf-8")).get("performances", []):
-                kopis.append((k.get("venue", ""), set(expand_dates(k)), k.get("name", "")))
+                kopis.append((k.get("venue", ""), set(expand_dates(k)), k.get("name", ""),
+                              hall_key(k.get("facility_name", ""))))
         except Exception as e:
             print(f"[WARN] KOPIS 비교용 파일 읽기 실패: {e}", file=sys.stderr)
 
@@ -590,7 +792,12 @@ def dedupe_items(items):
     # 제목이 긴(정보가 많은) 항목을 먼저 두어 그쪽을 남긴다
     for p in sorted(items, key=lambda x: -len(x.get("name", ""))):
         v, ds, nm = p.get("venue", ""), set(expand_dates(p)), p.get("name", "")
-        if any(kv == v and ds & kd and same_title(nm, kn) for kv, kd, kn in kopis):
+        hk = hall_key(p.get("facility_name", ""))
+        if any(kv == v and ds & kd and (
+                same_title(nm, kn)
+                # 같은 홀 같은 날이면 표기가 꽤 달라도 같은 공연으로 본다
+                or (hk and hk == kh and SequenceMatcher(None, core_title(nm), core_title(kn)).ratio() >= 0.45)
+               ) for kv, kd, kn, kh in kopis):
             dropped_kopis += 1
             continue
         if any(q.get("venue") == v and ds & set(expand_dates(q)) and same_title(nm, q.get("name", ""))
@@ -607,6 +814,8 @@ def filter_classical(items):
     out, dropped = [], 0
     for p in items:
         g = genre(p.get("name", ""))
+        if g is None and p.get("classical_verified"):
+            g = p.get("genre")  # 공연장이 직접 클래식으로 분류한 공연
         if g is None and p.get("source_type") == ORGANIZER_TYPE:
             g = "오케스트라"  # 서울시향 공식 일정은 항상 클래식
         if g is None:
@@ -638,18 +847,24 @@ def main():
     merged = {}
 
     lotte, lotte_ok = collect_lotte_year(lo, hi)
+    sac, sac_ok = collect_sac(lo, hi)
     goyang, goyang_ok = collect_goyang(lo, hi)
 
-    for p in lotte + goyang:
+    for p in lotte + sac + goyang:
         merged[(p["venue"], p["start_date"], norm_title(p["name"]))] = p
 
-    # Always try official Seoul Philharmonic fallback for Lotte performances.
-    phil = add_seoul_phil_lotte(merged, lo, hi)
+    # 롯데 공식 연간 일정을 못 받았을 때만 서울시향 공식 일정으로 보완한다.
+    if not lotte:
+        add_seoul_phil_lotte(merged, lo, hi)
 
     # If a venue's primary page failed, retain its previous records.
     if not lotte_ok:
         for p in previous:
             if p.get("venue") == "롯데콘서트홀":
+                merged[(p["venue"], p["start_date"], norm_title(p["name"]))] = p
+    if not sac_ok:
+        for p in previous:
+            if p.get("venue") == "예술의전당":
                 merged[(p["venue"], p["start_date"], norm_title(p["name"]))] = p
     if not goyang_ok:
         for p in previous:
@@ -676,6 +891,7 @@ def main():
             "lookahead_days": LOOKAHEAD_DAYS,
             "source_policy": {
                 "lotte": LOTTE_YEAR,
+                "sac": SAC_YEAR_PAGE,
                 "goyang": GOYANG_LIST,
                 "seoul_phil_fallback": SEOUL_PHIL_SEASON,
             },

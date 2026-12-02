@@ -427,7 +427,8 @@ async function load() {
     const cleaned = [];
     // 제목이 긴(정보가 많은) 항목을 우선 남긴다.
     [...supplementalFiltered].sort((a, b) => (b.name || "").length - (a.name || "").length).forEach(p => {
-      if (p.source_type !== ORGANIZER && !isClassicalTitle(p.name)) return;
+      // 공연장이 직접 클래식(음악당 공연 등)으로 분류한 공연은 제목 키워드 검사를 건너뛴다.
+      if (p.source_type !== ORGANIZER && !p.classical_verified && !isClassicalTitle(p.name)) return;
       const d = actualDates(p);
       if (kopisInfo.some(k => k.v === p.venue && overlapDates(d, k.d) && sameTitle(p.name, k.n))) return;
       if (cleaned.some(q => q.venue === p.venue && overlapDates(d, actualDates(q)) && sameTitle(p.name, q.name))) return;

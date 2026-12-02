@@ -62,6 +62,20 @@ python -m http.server 8000
 - `manifest.json`, `sw.js`, `icons/` — PWA(홈 화면 설치, 오프라인 지원) 관련 파일
 - `data/performances.json` — 파이프라인 결과물 (현재는 샘플 데이터)
 
+## 공연장 공식 연간 일정 (`fetch_venue_schedules.py`)
+
+KOPIS에 아직 안 올라온 공연(대관 공연, 먼 날짜 공연)을 채우기 위해 공연장 공식 연간
+일정을 직접 읽어 `data/venue_schedules.json`에 저장합니다. 오늘부터 400일까지 수집합니다.
+
+- **롯데콘서트홀**: 연간일정 페이지 HTML에 담긴 JSON(`"Schedule"`)으로 올해 일정을 읽고,
+  다음 해는 페이지가 쓰는 검색 API(`/api/historyBack/create` → `/product/performance/year/search`)로
+  받습니다. 롯데가 붙인 장르(클래식/무용)를 그대로 사용하고 대중음악·뮤지컬 등은 제외합니다.
+- **예술의전당**: `/site/main/program/schedule_year_ajax`(음악당·오페라하우스)를 호출합니다.
+  음악당 공연은 클래식으로 보고, 오페라하우스는 오페라/발레/무용 키워드가 있는 것만 남깁니다.
+- **고양아람누리**: 공식 공연목록 텍스트에서 아람누리 공연을 추출합니다.
+- KOPIS에 같은 공연(같은 공연장·날짜, 비슷한 제목 또는 같은 홀)이 있으면 KOPIS 카드를 우선합니다.
+- 어떤 공연장 접속이 실패하면 그 공연장의 이전 수집분을 그대로 유지합니다.
+
 ## 장르 분류에 대해
 
 KOPIS API 자체에는 "오케스트라/오페라/합창"처럼 세부 장르 코드가 없어서,
