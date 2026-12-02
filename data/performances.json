@@ -120,7 +120,7 @@
       "title": "2027 콘서트 뮤지컬 〈The Mission: K〉 티켓 오픈 안내",
       "open_at": "2026-12-03 14:00",
       "posted_at": "2026-12-02",
-      "dday": "D-1",
+      "dday": "D-0",
       "url": "https://www.sejongpac.or.kr/portal/bbs/B0000049/view.do?nttId=50282&menuNo=200440",
       "source": "세종문화회관 티켓오픈안내"
     },
@@ -395,18 +395,6 @@
       "state": "예정",
       "price_info": "R석 100,000원 / S석 70,000원 / A석 50,000원 / B석 30,000원",
       "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82752",
-      "source": "예술의전당 선예매 티켓오픈공지"
-    },
-    {
-      "venue": "예술의전당",
-      "title": "김계희 x 일리야 라쉬코프스키 <러시아의 유산>",
-      "open_at": "2026-12-01",
-      "posted_at": null,
-      "dday": null,
-      "hall": "IBK기업은행챔버홀",
-      "state": "예매",
-      "price_info": "R석 70,000원 / S석 50,000원",
-      "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87287",
       "source": "예술의전당 선예매 티켓오픈공지"
     },
     {
@@ -1195,7 +1183,7 @@
       "venue": "고양아람누리",
       "genre": "실내악·독주",
       "genre_guessed": true,
-      "is_new": true
+      "is_new": false
     },
     {
       "mt20id": "PF306413",
@@ -4893,7 +4881,7 @@
       "venue": "고양아람누리",
       "genre": "발레·무용",
       "genre_guessed": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "mt20id": "PF305467",
@@ -6126,7 +6114,7 @@
       "venue": "예술의전당",
       "genre": "실내악·독주",
       "genre_guessed": true,
-      "is_new": true
+      "is_new": false
     },
     {
       "mt20id": "PF303450",
@@ -6653,7 +6641,7 @@
       "venue": "예술의전당",
       "genre": "실내악·독주",
       "genre_guessed": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "mt20id": "PF306445",
@@ -7662,7 +7650,7 @@
       "venue": "예술의전당",
       "genre": "실내악·독주",
       "genre_guessed": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "mt20id": "PF307150",
@@ -7775,7 +7763,7 @@
       "venue": "고양아람누리",
       "genre": "오케스트라",
       "genre_guessed": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "mt20id": "PF305917",
@@ -7986,7 +7974,7 @@
       "venue": "세종문화회관",
       "genre": "실내악·독주",
       "genre_guessed": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "mt20id": "PF308003",
@@ -8043,7 +8031,7 @@
       "venue": "롯데콘서트홀",
       "genre": "실내악·독주",
       "genre_guessed": true,
-      "is_new": true
+      "is_new": false
     },
     {
       "mt20id": "PF307020",
@@ -8934,13 +8922,7 @@
       "venue": "예술의전당",
       "genre": "실내악·독주",
       "genre_guessed": true,
-      "ticket_open": {
-        "open_at": "2026-12-01",
-        "dday": null,
-        "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87287",
-        "source": "예술의전당 선예매 티켓오픈공지"
-      },
-      "is_new": true
+      "is_new": false
     },
     {
       "mt20id": "PF305559",
