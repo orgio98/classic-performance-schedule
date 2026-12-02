@@ -1,55 +1,990 @@
 {
-  "generated_at": "2026-12-01T10:13:00",
-  "lookahead_days": 180,
+  "generated_at": "2026-12-02T09:14:18",
+  "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
+    "sac": "https://www.sac.or.kr/site/main/program/schedule_year",
     "goyang": "https://www.artgy.or.kr/PF/PF0201L.aspx",
     "seoul_phil_fallback": "https://www.seoulphil.or.kr/srvc/bbs/1/detail?dynmPstNo=1186"
   },
   "performances": [
     {
-      "id": "롯데콘서트홀:20261218:2026서울시향얍판츠베덴의베토벤환희의송가",
-      "venue": "롯데콘서트홀",
-      "facility_name": "롯데콘서트홀",
-      "name": "2026 서울시향 얍 판 츠베덴의 베토벤 환희의 송가 ②",
-      "start_date": "20261218",
-      "end_date": "20261218",
+      "id": "예술의전당:SN84510",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "테너 전병운 리싸이틀",
+      "start_date": "20261202",
+      "end_date": "20261202",
       "specific_dates": [],
-      "time": "19:30",
-      "genre": "오케스트라",
+      "time": "",
+      "genre": "실내악·독주",
       "genre_guessed": false,
-      "source": "롯데콘서트홀",
-      "source_type": "venue_schedule_official_organizer",
-      "source_url": "https://www.seoulphil.or.kr/",
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=84510",
       "booking_links": [
         {
-          "name": "서울시향",
-          "url": "https://www.seoulphil.or.kr/"
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=84510"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/5e20fba61b8149ccbab211d337c69212"
+    },
+    {
+      "id": "예술의전당:SN77600",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "<바로크 건반 음악 시리즈 III> 박해진 피아노 독주회",
+      "start_date": "20261203",
+      "end_date": "20261203",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77600",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77600"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/287231dc67d44a019c60b75be3c1b903"
+    },
+    {
+      "id": "예술의전당:SN78416",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "이야기가 있는 김수연 바이올린 독주회",
+      "start_date": "20261204",
+      "end_date": "20261204",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=78416",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=78416"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/b739848788be4ea8aebf316d37ae3b11"
+    },
+    {
+      "id": "예술의전당:SN78415",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "홍혜도 피아노독주회- 슈베르트",
+      "start_date": "20261205",
+      "end_date": "20261205",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=78415",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=78415"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/82e33176df494e4eb4bc2591c8a4b14b"
+    },
+    {
+      "id": "고양아람누리:20261206:고양상주단체고잉홈프로젝트베토벤교향곡제9번합창",
+      "venue": "고양아람누리",
+      "facility_name": "고양아람누리",
+      "name": "고양상주단체 - 고잉홈프로젝트 [베토벤 교향곡 제9번 '합창']",
+      "start_date": "20261206",
+      "end_date": "20261206",
+      "specific_dates": [],
+      "time": "",
+      "genre": "합창",
+      "genre_guessed": false,
+      "source": "고양아람누리",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
+      "booking_links": [
+        {
+          "name": "고양아람누리",
+          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
         }
       ],
       "is_kopis": false
     },
     {
-      "id": "롯데콘서트홀:20261218:2026서울시향얍판츠베덴의베토벤환희의송가",
-      "venue": "롯데콘서트홀",
-      "facility_name": "롯데콘서트홀",
-      "name": "2026 서울시향 얍 판 츠베덴의 베토벤 환희의 송가 ②",
-      "start_date": "20270109",
-      "end_date": "20270109",
+      "id": "예술의전당:SN84173",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "박민혜 피아노 독주회",
+      "start_date": "20261206",
+      "end_date": "20261206",
       "specific_dates": [],
-      "time": "19:30",
-      "genre": "오케스트라",
+      "time": "",
+      "genre": "실내악·독주",
       "genre_guessed": false,
-      "source": "롯데콘서트홀",
-      "source_type": "venue_schedule_official_organizer",
-      "source_url": "https://www.seoulphil.or.kr/",
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=84173",
       "booking_links": [
         {
-          "name": "서울시향",
-          "url": "https://www.seoulphil.or.kr/"
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=84173"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/11d8ea28d4de4808aff70099b1788d59"
+    },
+    {
+      "id": "예술의전당:SN78773",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "최유리 서영빈 피아노 듀오 리사이틀",
+      "start_date": "20261208",
+      "end_date": "20261208",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=78773",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=78773"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/e25941fe573c4ee881da7bc3e1c4ccee"
+    },
+    {
+      "id": "예술의전당:SN84093",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "Russian Kaleidoscope",
+      "start_date": "20261209",
+      "end_date": "20261209",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=84093",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=84093"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/2c024c7e76764e1ba68b6fd78c30f46e"
+    },
+    {
+      "id": "고양아람누리:20261210:고양시립합창단제86회정기연주회",
+      "venue": "고양아람누리",
+      "facility_name": "고양아람누리",
+      "name": "고양시립합창단 제86회 정기연주회",
+      "start_date": "20261210",
+      "end_date": "20261210",
+      "specific_dates": [],
+      "time": "",
+      "genre": "합창",
+      "genre_guessed": false,
+      "source": "고양아람누리",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
+      "booking_links": [
+        {
+          "name": "고양아람누리",
+          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
         }
       ],
       "is_kopis": false
+    },
+    {
+      "id": "롯데콘서트홀:20261210:대한민국해군군악대창설80주년기념연주회",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "대한민국 해군 군악대 창설 80주년 기념연주회",
+      "start_date": "20261210",
+      "end_date": "20261210",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261316",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261316"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "대관",
+      "poster": "https://www.lotteconcerthall.com/Down/Perf/202611/%ED%95%B4%EA%B5%B0_%ED%8F%AC%EC%8A%A4%ED%84%B0.jpg"
+    },
+    {
+      "id": "예술의전당:SN81054",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "장문영 바이올린 독주회 \"모차르트 소나타 전곡 시리즈 I\"",
+      "start_date": "20261210",
+      "end_date": "20261210",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=81054",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=81054"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/642d6b268b6345dd81298c5b0f229665"
+    },
+    {
+      "id": "예술의전당:SN86292",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (오페라극장)",
+      "name": "2026 예술의전당 & 국립발레단 <호두까기인형>",
+      "start_date": "20261211",
+      "end_date": "20261227",
+      "specific_dates": [],
+      "time": "",
+      "genre": "발레·무용",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=86292",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=86292"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/73e6bb417468422082bdbf03789ecaa2"
+    },
+    {
+      "id": "예술의전당:SN79992",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "박혜미 피아노 독주회",
+      "start_date": "20261211",
+      "end_date": "20261211",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=79992",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=79992"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/77abe27a38ae4f37962f0c0281c56810"
+    },
+    {
+      "id": "예술의전당:SN77276",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "신지은 피아노 독주회",
+      "start_date": "20261213",
+      "end_date": "20261213",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77276",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77276"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/263842b21a534c35a18bc6e9288d1b9c"
+    },
+    {
+      "id": "예술의전당:SN77856",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
+      "name": "2026 스페셜 하모니",
+      "start_date": "20261215",
+      "end_date": "20261215",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77856",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77856"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/9a95d94d310a4a8cbedb0ab2b5e1a74d"
+    },
+    {
+      "id": "예술의전당:SN77913",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "아츠앤라이프 SSP 제5회 정기연주회",
+      "start_date": "20261215",
+      "end_date": "20261215",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77913",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77913"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/ffc9c5f981c74b67b0fabac82544265a"
+    },
+    {
+      "id": "고양아람누리:20261216:2026고양월드클래식패키지패키지",
+      "venue": "고양아람누리",
+      "facility_name": "고양아람누리",
+      "name": "2026 고양월드클래식 패키지 [패키지]",
+      "start_date": "20261216",
+      "end_date": "20261220",
+      "specific_dates": [
+        "20261216",
+        "20261220"
+      ],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "고양아람누리",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
+      "booking_links": [
+        {
+          "name": "고양아람누리",
+          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
+        }
+      ],
+      "is_kopis": false
+    },
+    {
+      "id": "예술의전당:SN74853",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (콘서트홀)",
+      "name": "고잉홈프로젝트 X 쇼스타코비치 전곡: 교향곡 14번",
+      "start_date": "20261216",
+      "end_date": "20261216",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=74853",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=74853"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/093eb23a4afc4727b804e90adc400551"
+    },
+    {
+      "id": "예술의전당:SN81052",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "홍승아 바로크 첼로 독주회",
+      "start_date": "20261217",
+      "end_date": "20261217",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=81052",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=81052"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/c80a3974f54549c9946adbfa23224f0d"
+    },
+    {
+      "id": "예술의전당:SN77201",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "제이슨 배 피아노 리사이틀",
+      "start_date": "20261218",
+      "end_date": "20261218",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77201",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77201"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/360e6ff723074b40a8404d5c2b846236"
+    },
+    {
+      "id": "예술의전당:SN76932",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
+      "name": "10회 인춘음악회",
+      "start_date": "20261219",
+      "end_date": "20261219",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=76932",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=76932"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": ""
+    },
+    {
+      "id": "예술의전당:SN77596",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (리사이틀홀)",
+      "name": "유효정 바이올린 독주회",
+      "start_date": "20261219",
+      "end_date": "20261219",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77596",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77596"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": ""
+    },
+    {
+      "id": "예술의전당:SN80992",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "현앙상블 제1회 정기연주회",
+      "start_date": "20261219",
+      "end_date": "20261219",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=80992",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80992"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/a9d55c9750a146f5a64eb5bca30b2376"
+    },
+    {
+      "id": "예술의전당:SN77403",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
+      "name": "바로크 in 모던 - 송년음악회",
+      "start_date": "20261220",
+      "end_date": "20261220",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77403",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77403"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/247d0b2b88c1414d97d9e07f5091d0f8"
+    },
+    {
+      "id": "예술의전당:SN77595",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "심근수 피아노 독주회",
+      "start_date": "20261220",
+      "end_date": "20261220",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77595",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77595"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/be7dc65343f44516b04e571f04d1de80"
+    },
+    {
+      "id": "예술의전당:SN84172",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "손세혁 피아노 독주회",
+      "start_date": "20261222",
+      "end_date": "20261222",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=84172",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=84172"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/5ef339d58c4e46859cf6788c87506b67"
+    },
+    {
+      "id": "예술의전당:SN78412",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "케이 김경은 피아노 리사이틀 <베토벤 피아노 소나타 전곡 시리즈 V：The Path to Silence>",
+      "start_date": "20261223",
+      "end_date": "20261223",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=78412",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=78412"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/d9460c67981b41b084ec3264f824205e"
+    },
+    {
+      "id": "고양아람누리:20261224:이탈리아음악협회28회2026년정기음악회",
+      "venue": "고양아람누리",
+      "facility_name": "고양아람누리",
+      "name": "이탈리아음악협회-2.8회 2026년 정기음악회",
+      "start_date": "20261224",
+      "end_date": "20261224",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "고양아람누리",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
+      "booking_links": [
+        {
+          "name": "고양아람누리",
+          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
+        }
+      ],
+      "is_kopis": false
+    },
+    {
+      "id": "예술의전당:SN77198",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "라 플루티시모 크리스마스 이야기",
+      "start_date": "20261224",
+      "end_date": "20261224",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77198",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77198"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/2f0c6c820a2f492c80b711585c7ab0a1"
+    },
+    {
+      "id": "예술의전당:SN77694",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "2026 크리스마스 음악회",
+      "start_date": "20261225",
+      "end_date": "20261225",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77694",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77694"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/8f4b06d533e743d69bd00f9cfa2f5354"
+    },
+    {
+      "id": "예술의전당:SN76432",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (콘서트홀)",
+      "name": "오퍼커션 앙상블 10주년 기념 연주회",
+      "start_date": "20261226",
+      "end_date": "20261226",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=76432",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=76432"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": ""
+    },
+    {
+      "id": "예술의전당:SN77335",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (리사이틀홀)",
+      "name": "이시현 피아노 리사이틀 : My Music Note",
+      "start_date": "20261226",
+      "end_date": "20261226",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77335",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77335"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/226f06a062bc4c968984e4b6035aaf61"
+    },
+    {
+      "id": "예술의전당:SN77854",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "제40회 피아노모 정기연주회",
+      "start_date": "20261226",
+      "end_date": "20261226",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77854",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77854"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/243b6e16296044e9ad55ff15d7a2f700"
+    },
+    {
+      "id": "예술의전당:SN80255",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "김정훈 바이올린 독주회",
+      "start_date": "20261227",
+      "end_date": "20261227",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=80255",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80255"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": ""
+    },
+    {
+      "id": "예술의전당:SN77692",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (리사이틀홀)",
+      "name": "전세윤 피아노 독주회",
+      "start_date": "20261227",
+      "end_date": "20261227",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77692",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77692"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": ""
+    },
+    {
+      "id": "고양아람누리:20261229:제23회신일중학교mnemosynewindorchestra정기연주회",
+      "venue": "고양아람누리",
+      "facility_name": "고양아람누리",
+      "name": "제23회 신일중학교 Mnemosyne Wind Orchestra 정기연주회",
+      "start_date": "20261229",
+      "end_date": "20261229",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "고양아람누리",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
+      "booking_links": [
+        {
+          "name": "고양아람누리",
+          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
+        }
+      ],
+      "is_kopis": false
+    },
+    {
+      "id": "예술의전당:SN77512",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "손혜미 피아노 독주회",
+      "start_date": "20261229",
+      "end_date": "20261229",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77512",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77512"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": ""
+    },
+    {
+      "id": "예술의전당:SN77853",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (리사이틀홀)",
+      "name": "정영안 첼로 독주회",
+      "start_date": "20261229",
+      "end_date": "20261229",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77853",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77853"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/5c6ff2b6733c4fb3bd325e2195d404b8"
+    },
+    {
+      "id": "예술의전당:SN80032",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
+      "name": "카메라타 안티콰 서울이 전하는 바로크음악 송년음악회",
+      "start_date": "20261229",
+      "end_date": "20261229",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=80032",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80032"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": ""
+    },
+    {
+      "id": "예술의전당:SN80012",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "천필우 피아노 독주회",
+      "start_date": "20261230",
+      "end_date": "20261230",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=80012",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80012"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/bf6685c972774a2dbea9f0c24ed094ce"
+    },
+    {
+      "id": "예술의전당:SN77852",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "앙상블 자유(JaU) 제2회 정기연주회",
+      "start_date": "20261231",
+      "end_date": "20261231",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77852",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77852"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/fd8a90a16d4c40aaae7a7e0a2a83c869"
     }
   ]
 }
