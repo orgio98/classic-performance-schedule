@@ -499,6 +499,9 @@ def collect_sac(lo, hi):
                 print(f"[WARN] 예술의전당 {y}년 분류{cat} 실패: {e}", file=sys.stderr)
                 continue
             if not rows:
+                if y > date.today().year:
+                    ok += 1  # 내년 이후 일정은 아직 안 올라왔을 수 있다
+                    continue
                 print(f"[WARN] 예술의전당 {y}년 분류{cat}: 0행 (구조 변경 가능성)", file=sys.stderr)
                 continue
             ok += 1
@@ -880,8 +883,27 @@ def main():
         key=lambda p: (p.get("start_date", ""), p.get("venue", ""), p.get("name", "")),
     )
 
+    # 롯데·예술의전당 공식 일정을 못 받았으면 (데이터는 이전 것을 유지하되)
+    # 실행을 실패로 끝내서 GitHub가 실패 알림 메일을 보내게 한다.
+    problems = []
+    if not lotte_ok or not lotte:
+        problems.append(f"롯데콘서트홀 공식 일정 수집 실패 ({len(lotte)}건)")
+    if not sac_ok or not sac:
+        problems.append(f"예술의전당 공식 일정 수집 실패 ({len(sac)}건)")
+    if not goyang:
+        # 고양은 기존에도 0건인 날이 많아 알림 대상에서 제외하고 경고만 남긴다
+        print("[WARN] 고양아람누리 공식 목록 0건", file=sys.stderr)
+
+    def finish():
+        if problems:
+            print("[FAIL] " + " / ".join(problems) +
+                  " -> 사이트 구조 변경이나 접속 차단을 확인하세요.", file=sys.stderr)
+            sys.exit(1)
+
     if not items and previous:
         print(f"[SAFE] 공식 수집 결과 0건 -> 기존 {len(previous)}건 유지")
+        problems.append("전체 0건")
+        finish()
         return
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -900,6 +922,7 @@ def main():
         encoding="utf-8",
     )
     print(f"저장 완료: {OUT} / {len(items)}건")
+    finish()
 
 
 if __name__ == "__main__":

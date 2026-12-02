@@ -24,13 +24,16 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: python fetch_kopis_classical.py
 
+      # KOPIS가 실패해도 공연장 수집과 커밋은 계속 진행한다.
+      # 어느 단계든 실패하면 실행 전체가 실패로 표시되어 GitHub가 알림 메일을 보낸다.
       - name: Run official venue schedule pipeline
+        if: ${{ !cancelled() }}
         env:
           PYTHONUNBUFFERED: "1"
-        continue-on-error: true
         run: python fetch_venue_schedules.py
 
       - name: Commit updated data
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
