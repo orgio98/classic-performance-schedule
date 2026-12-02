@@ -414,7 +414,7 @@ LOTTE_DROP_GENRES = {"대중음악", "뮤지컬", "재즈", "국악", "크로스
 
 def collect_lotte_year(lo, hi):
     items = {}
-    years = sorted({int(lo[:4]), int(hi[:4])})
+    years = list(range(int(lo[:4]), int(hi[:4]) + 1))
     ok_years = 0
     this_year = date.today().year
 
@@ -489,7 +489,7 @@ def collect_sac(lo, hi):
     """예술의전당 연간일정 (음악당 + 오페라하우스)."""
     items = {}
     calls = ok = 0
-    for y in sorted({int(lo[:4]), int(hi[:4])}):
+    for y in list(range(int(lo[:4]), int(hi[:4]) + 1)):
         for cat, hall_classical in (("2", True), ("3", False)):
             calls += 1
             url = f"{SAC_YEAR_AJAX}?searchYear={y}&CATEGORY_PRIMARY={cat}"
