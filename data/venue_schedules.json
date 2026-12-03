@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:47:53",
+  "generated_at": "2026-12-03T21:06:57",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -8,30 +8,6 @@
     "seoul_phil_fallback": "https://www.seoulphil.or.kr/srvc/bbs/1/detail?dynmPstNo=1186"
   },
   "performances": [
-    {
-      "id": "예술의전당:SN84510",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (인춘아트홀)",
-      "name": "테너 전병운 리싸이틀",
-      "start_date": "20261202",
-      "end_date": "20261202",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=84510",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=84510"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true,
-      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/5e20fba61b8149ccbab211d337c69212"
-    },
     {
       "id": "예술의전당:SN77600",
       "venue": "예술의전당",
@@ -199,7 +175,7 @@
       "is_kopis": false,
       "classical_verified": true,
       "production_type": "대관",
-      "poster": "https://www.lotteconcerthall.com/Down/Perf/202611/%ED%95%B4%EA%B5%B0_%ED%8F%AC%EC%8A%A4%ED%84%B0.jpg"
+      "poster": "https://www.lotteconcerthall.com/Down/Perf/202612/2073fdb4-0f99-4436-a28f-6711bcac5c69.jpg"
     },
     {
       "id": "예술의전당:SN81054",
@@ -751,7 +727,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/9f835d2456944802a58bbd7cec9d916c"
     },
     {
       "id": "예술의전당:SN77512",
@@ -874,56 +850,6 @@
       "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/fd8a90a16d4c40aaae7a7e0a2a83c869"
     },
     {
-      "id": "롯데콘서트홀:20270104:소리나무숲합창단창단연주회",
-      "venue": "롯데콘서트홀",
-      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
-      "name": "소리나무숲합창단 창단연주회",
-      "start_date": "20270104",
-      "end_date": "20270104",
-      "specific_dates": [],
-      "time": "",
-      "genre": "합창",
-      "genre_guessed": false,
-      "source": "롯데콘서트홀",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.lotteconcerthall.com/product/performance/261306",
-      "booking_links": [
-        {
-          "name": "롯데콘서트홀",
-          "url": "https://www.lotteconcerthall.com/product/performance/261306"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true,
-      "production_type": "대관",
-      "poster": "https://www.lotteconcerthall.com/Down/Perf/202611/29db9d29-8b66-420a-b022-4e510f172687.jpg"
-    },
-    {
-      "id": "롯데콘서트홀:20270106:클로이추아바이올린리사이틀",
-      "venue": "롯데콘서트홀",
-      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
-      "name": "클로이 추아 바이올린 리사이틀",
-      "start_date": "20270106",
-      "end_date": "20270106",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "롯데콘서트홀",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.lotteconcerthall.com/product/performance/261307",
-      "booking_links": [
-        {
-          "name": "롯데콘서트홀",
-          "url": "https://www.lotteconcerthall.com/product/performance/261307"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true,
-      "production_type": "대관",
-      "poster": "https://www.lotteconcerthall.com/Down/Rent/202611/9d8612aa-c441-4048-a624-9e67b1fed58c.jpg"
-    },
-    {
       "id": "예술의전당:SN87191",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (리사이틀홀)",
@@ -993,7 +919,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/54f767406be84750b59baffff5dab2a2"
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/f95e8a86c3564b5bb8754e6b3a5bef4f"
     },
     {
       "id": "예술의전당:SN82237",
@@ -1066,30 +992,6 @@
       "is_kopis": false,
       "classical_verified": true,
       "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/167150e1749f4266a6e2df9a083b0e3b"
-    },
-    {
-      "id": "예술의전당:SN82529",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "name": "솔리스 페스티벌 앙상블 정기연주회",
-      "start_date": "20270113",
-      "end_date": "20270113",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=82529",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82529"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true,
-      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/210282ee73914550928115c9589c7ac5"
     },
     {
       "id": "예술의전당:SN82430",
@@ -1219,7 +1121,7 @@
       "id": "예술의전당:SN82526",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "name": "CMS ROUND-TABLE 정기연주회",
+      "name": "CMS ROUND-TABLE의 친절한 클래식 “String Variations”",
       "start_date": "20270116",
       "end_date": "20270116",
       "specific_dates": [],
@@ -1406,7 +1308,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/a725169bfa494667b81aca5c59dba2f5"
     },
     {
       "id": "예술의전당:SN82429",
@@ -2156,12 +2058,12 @@
       "id": "예술의전당:SN87286",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (콘서트홀)",
-      "name": "말러, 교향곡 2번 “부활”",
+      "name": "낭만주의 거장 <말러(부활) & 라흐마니노프>",
       "start_date": "20270214",
       "end_date": "20270214",
       "specific_dates": [],
       "time": "",
-      "genre": "오케스트라",
+      "genre": "실내악·독주",
       "genre_guessed": false,
       "source": "예술의전당",
       "source_type": "venue_schedule",
