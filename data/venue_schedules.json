@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:06:57",
+  "generated_at": "2026-12-04T10:44:48",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -8,30 +8,6 @@
     "seoul_phil_fallback": "https://www.seoulphil.or.kr/srvc/bbs/1/detail?dynmPstNo=1186"
   },
   "performances": [
-    {
-      "id": "예술의전당:SN77600",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (인춘아트홀)",
-      "name": "<바로크 건반 음악 시리즈 III> 박해진 피아노 독주회",
-      "start_date": "20261203",
-      "end_date": "20261203",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77600",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77600"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true,
-      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/287231dc67d44a019c60b75be3c1b903"
-    },
     {
       "id": "예술의전당:SN78416",
       "venue": "예술의전당",
@@ -466,30 +442,6 @@
       "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/a9d55c9750a146f5a64eb5bca30b2376"
     },
     {
-      "id": "예술의전당:SN77403",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "name": "바로크 in 모던 - 송년음악회",
-      "start_date": "20261220",
-      "end_date": "20261220",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77403",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77403"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true,
-      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/247d0b2b88c1414d97d9e07f5091d0f8"
-    },
-    {
       "id": "예술의전당:SN77595",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
@@ -634,30 +586,6 @@
       "poster": ""
     },
     {
-      "id": "예술의전당:SN77335",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (리사이틀홀)",
-      "name": "이시현 피아노 리사이틀 : My Music Note",
-      "start_date": "20261226",
-      "end_date": "20261226",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77335",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77335"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true,
-      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/226f06a062bc4c968984e4b6035aaf61"
-    },
-    {
       "id": "예술의전당:SN77854",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
@@ -703,7 +631,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/6712f8c479164900b417427f6b690c4f"
     },
     {
       "id": "예술의전당:SN77692",
@@ -1139,7 +1067,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/f914e18cf5214c4d85c09433814dbf1f"
     },
     {
       "id": "예술의전당:SN82235",
@@ -1188,30 +1116,6 @@
       "is_kopis": false,
       "classical_verified": true,
       "poster": ""
-    },
-    {
-      "id": "예술의전당:SN82080",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (리사이틀홀)",
-      "name": "소프라노 강은총 귀국독창회",
-      "start_date": "20270116",
-      "end_date": "20270116",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=82080",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82080"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true,
-      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/719915aa24884bedb67f4125f59f0744"
     },
     {
       "id": "롯데콘서트홀:20270117:한상일papa페스티벌오케스트라창단연주회",
@@ -1404,7 +1308,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/270cc3bb4d33417dafa34e202365db10"
     },
     {
       "id": "예술의전당:SN82079",
@@ -2202,7 +2106,7 @@
       "id": "예술의전당:SN82076",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "name": "[국내초연] 칼다라 바로크 오라토리오 <그리스도 앞의 마리아 막달레나>",
+      "name": "[국내초연] 칼다라 오라토리오 <막달레나>",
       "start_date": "20270216",
       "end_date": "20270216",
       "specific_dates": [],
@@ -2412,7 +2316,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/78475b5d84994d09862c9e3fce2259d5"
     },
     {
       "id": "예술의전당:SN82231",
@@ -2533,7 +2437,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/4139535da2e34906b19cdf8ab1c1eda6"
     },
     {
       "id": "예술의전당:SN82514",
@@ -2966,7 +2870,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/05a25de7b1b84aae8a3830467e3fcf47"
     },
     {
       "id": "예술의전당:SN82510",
@@ -3110,7 +3014,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/5c33bb06d7e64b89b8d631f03be2b873"
     },
     {
       "id": "예술의전당:SN84646",
@@ -3498,7 +3402,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/39a42759819e405dbb45e2fb435c84bb"
     },
     {
       "id": "예술의전당:SN82352",
@@ -4458,7 +4362,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/6cd33fee2b584d0da587a7b603ba49ed"
     },
     {
       "id": "예술의전당:SN82500",
@@ -11915,7 +11819,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/e04295204a854575a42e13555c2da960"
     },
     {
       "id": "예술의전당:SN82773",
@@ -13002,30 +12906,6 @@
       "poster": ""
     },
     {
-      "id": "예술의전당:SN85048",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (리사이틀홀)",
-      "name": "리오 피아노 듀오 리사이틀 두 번째 이야기",
-      "start_date": "20270709",
-      "end_date": "20270709",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=85048",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=85048"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true,
-      "poster": ""
-    },
-    {
       "id": "예술의전당:SN85229",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (IBK챔버홀)",
@@ -13767,7 +13647,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/f20d6661be2d48b39324b0b0df4340b5"
     },
     {
       "id": "예술의전당:SN85226",
@@ -15838,7 +15718,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/82206b02a80846f0b2951ff687ef59ab"
     },
     {
       "id": "예술의전당:SN85010",
@@ -19680,7 +19560,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/8b3f2b05856346d4b3b9094e7e88ca68"
     },
     {
       "id": "예술의전당:SN86894",
@@ -20476,7 +20356,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/e5223c3870f34621abf328c84830b343"
     },
     {
       "id": "예술의전당:SN84997",
@@ -21053,7 +20933,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/1f296f2f6d7f4e5b934c897cff12683a"
     },
     {
       "id": "예술의전당:SN80456",
