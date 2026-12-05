@@ -60,6 +60,23 @@
     border: 1px solid var(--border); background: var(--card); color: var(--text);
     font-family: inherit;
   }
+  .searchwrap { position: relative; margin-bottom: 10px; }
+  .search {
+    width: 100%; box-sizing: border-box; padding: 9px 34px 9px 12px; border-radius: 9px;
+    font-size: 14px; border: 1px solid var(--border); background: var(--card);
+    color: var(--text); font-family: inherit;
+  }
+  .search:focus { outline: none; border-color: var(--accent); }
+  .searchclear {
+    position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+    border: 0; background: none; color: var(--muted); font-size: 18px; cursor: pointer;
+    padding: 4px 6px; display: none;
+  }
+  .searchclear.show { display: block; }
+  .searchinfo { font-size: 12px; color: var(--muted); margin: -4px 0 10px 2px; }
+  .searchinfo:empty { display: none; }
+  .pstory { font-size: 12px; color: var(--muted); margin-top: 3px; }
+  mark { background: #ffe58a; color: inherit; border-radius: 2px; padding: 0 1px; }
   .chip {
     flex: 0 0 auto; padding: 7px 13px; border-radius: 999px;
     background: var(--card); border: 1px solid var(--border);
@@ -222,6 +239,12 @@
   <div class="hallwrap">
     <select class="hallsel" id="hallsel"></select>
   </div>
+  <div class="searchwrap">
+    <input class="search" id="search" type="search" enterkeyhint="search"
+           placeholder="연주자 · 곡명 · 단체 검색 (예: 조성진, 말러, 서울시향)" autocomplete="off">
+    <button class="searchclear" id="searchclear" aria-label="검색어 지우기">×</button>
+  </div>
+  <div class="searchinfo" id="searchinfo"></div>
 
   <div id="view-cal">
     <div class="calbar">
@@ -259,6 +282,7 @@ function venueList() {
   return ["전체", ...found];
 }
 let all = [], opens = [], genre = "전체", venue = "전체", hall = "전체", view = "cal";
+let query = "";   // 연주자·곡명 검색어 (공백으로 나누면 모두 포함하는 공연만)
 let cursor = new Date();
 let selected = todayStr();
 
@@ -286,9 +310,65 @@ function runsOn(p, ymd) {
   const s = norm(p.start_date), e = norm(p.end_date) || s;
   return s && ymd >= s && ymd <= e;
 }
-// 장르 + 공연장(기관) + 세부 홀을 모두 만족하는 공연만 남긴다
+// ── 검색 ──────────────────────────────────────────────
+// 공연명 · 출연진 · 제작진 · 주최 · 공연 소개(곡목이 적힌 경우) · 홀 이름에서 찾는다.
+// 띄어쓰기·대소문자·문장부호는 무시한다 ("서울 시향" = "서울시향").
+// 공연장 공식 일정만 있는 공연은 출연진 정보가 없어 공연명에서만 찾을 수 있다.
+const SEARCH_ALIASES = {
+  "서울시향": ["서울시립교향악단"], "서울시립교향악단": ["서울시향"],
+  "kbs교향악단": ["kbs"], "차이코프스키": ["차이콥스키"], "차이콥스키": ["차이코프스키"],
+  "라흐마니노프": ["라흐마니노브"], "드보르작": ["드보르자크"], "드보르자크": ["드보르작"],
+  "쇼스타코비치": ["쇼스타코비취"], "프로코피예프": ["프로코피에프"], "프로코피에프": ["프로코피예프"],
+};
+function squash(s) {
+  return (s || "").toLowerCase().replace(/[\s·,.:;!?'"“”‘’()\[\]<>《》〈〉「」『』\-_/&]+/g, "");
+}
+function searchText(p) {
+  if (p._search == null) {
+    p._search = squash([p.name, p.cast, p.crew, p.company, p.story, p.facility_name].join(" "));
+  }
+  return p._search;
+}
+function queryTerms() {
+  return query.split(/\s+/).map(squash).filter(Boolean);
+}
+function matchesQuery(p) {
+  const terms = queryTerms();
+  if (!terms.length) return true;
+  const hay = searchText(p);
+  return terms.every(t => hay.includes(t) || (SEARCH_ALIASES[t] || []).some(a => hay.includes(squash(a))));
+}
+// 화면에 보이는 원문에서 검색어를 노란색으로 표시한다 (띄어쓰기 차이는 무시하지 않음).
+function hl(text) {
+  let out = esc(text);
+  const words = query.split(/\s+/).filter(w => w.length >= 1);
+  if (!words.length) return out;
+  words.flatMap(w => [w, ...(SEARCH_ALIASES[squash(w)] || [])]).forEach(w => {
+    const re = new RegExp("(" + esc(w).replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "gi");
+    out = out.replace(/(^|>)([^<]*)/g, (m, a, b) => a + b.replace(re, "<mark>$1</mark>"));
+  });
+  return out;
+}
+// 검색어가 공연 소개에만 있을 때, 왜 걸렸는지 보이도록 그 주변 글을 짧게 보여준다.
+function storySnippet(p) {
+  if (!query.trim() || !p.story) return "";
+  const shown = squash([p.name, p.cast, p.crew, p.company].join(" "));
+  const terms = queryTerms();
+  if (terms.every(t => shown.includes(t))) return "";
+  const low = p.story.toLowerCase();
+  let i = -1;
+  for (const w of query.split(/\s+/).filter(Boolean).flatMap(w => [w, ...(SEARCH_ALIASES[squash(w)] || [])])) {
+    i = low.indexOf(w.toLowerCase()); if (i >= 0) break;
+  }
+  if (i < 0) return "";
+  const s = Math.max(0, i - 30), e = Math.min(p.story.length, i + 60);
+  return (s > 0 ? "…" : "") + p.story.slice(s, e) + (e < p.story.length ? "…" : "");
+}
+
+// 장르 + 공연장(기관) + 세부 홀 + 검색어를 모두 만족하는 공연만 남긴다
 function filtered() {
   return all.filter(p =>
+    matchesQuery(p) &&
     (genre === "전체" || p.genre === genre) &&
     (venue === "전체" || p.venue === venue) &&
     (hall === "전체" || p.facility_name === hall)
@@ -299,6 +379,7 @@ function filtered() {
 // 칩에 표시되는 숫자가 "이걸 누르면 몇 건이 보이는지"와 일치한다.
 function countBy(axis, value) {
   return all.filter(p =>
+    matchesQuery(p) &&
     (axis === "genre" ? true : (genre === "전체" || p.genre === genre)) &&
     (axis === "venue" ? true : (venue === "전체" || p.venue === venue)) &&
     (axis === "venue" ? true : (hall === "전체" || p.facility_name === hall)) &&
@@ -531,17 +612,30 @@ function renderHallSelect() {
   sel.style.display = "";
   if (!halls.includes(hall)) hall = "전체";
 
-  sel.innerHTML = `<option value="전체">세부 공연장 전체 (${pool.length})</option>` +
+  // 홀 목록은 그대로 두고, 숫자만 검색어를 반영한다
+  const hits = pool.filter(matchesQuery);
+  sel.innerHTML = `<option value="전체">세부 공연장 전체 (${hits.length})</option>` +
     halls.map(hn => {
-      const n = pool.filter(p => p.facility_name === hn).length;
+      const n = hits.filter(p => p.facility_name === hn).length;
       return `<option value="${esc(hn)}"${hn === hall ? " selected" : ""}>${esc(hn)} (${n})</option>`;
     }).join("");
   sel.onchange = () => { hall = sel.value; renderAll(); };
 }
 
 function renderAll() {
+  renderSearchInfo();
   if (view === "cal") { renderCalendar(); renderDayList(); }
   else { renderList(); }
+}
+
+function renderSearchInfo() {
+  const el = document.getElementById("searchinfo");
+  if (!query.trim()) { el.textContent = ""; return; }
+  const today = todayStr();
+  const hits = filtered().filter(p => (norm(p.end_date) || norm(p.start_date)) >= today);
+  el.textContent = hits.length
+    ? `‘${query.trim()}’ 검색 결과 ${hits.length}건` + (view === "cal" ? " · 목록 탭에서 한눈에 볼 수 있어요" : "")
+    : `‘${query.trim()}’ 공연이 없습니다. 공연장 공식 일정은 출연진 정보 없이 공연명만 있어 검색에서 빠질 수 있어요.`;
 }
 
 function renderCalendar() {
@@ -675,7 +769,7 @@ function renderList() {
 
   // ① 오픈 예정 공지 (KOPIS에 아직 없는 공연 포함) — 장르 필터가 걸리면 숨긴다
   //    (공지에는 장르 정보가 없어서 어느 장르인지 판단할 수 없음)
-  const ups = genre === "전체" ? upcomingOpens() : [];
+  const ups = (genre === "전체" && !query.trim()) ? upcomingOpens() : [];
   if (ups.length) {
     html += '<div class="sechead"><i class="dot"></i>예매 오픈 예정 ' + ups.length + '건</div>';
     html += ups.map(openCardHtml).join("");
@@ -793,7 +887,9 @@ function cardHtml(p) {
     ? '<span class="badge">공연장 공식 일정</span>' : '';
   const isNew = p.is_new || isUpcomingOpen(p);
   const newBadge = isNew ? '<span class="newbadge">NEW</span>' : "";
-  const cast = p.cast ? `<div class="pcast">${esc(p.cast)}</div>` : "";
+  const cast = p.cast ? `<div class="pcast">${hl(p.cast)}</div>` : "";
+  const snip = storySnippet(p);
+  const story = snip ? `<div class="pstory">소개: ${hl(snip)}</div>` : "";
   const poster = p.poster
     ? `<img class="poster" src="${esc(p.poster)}" alt="" loading="lazy" onerror="this.style.display='none'">`
     : `<div class="poster"></div>`;
@@ -801,10 +897,11 @@ function cardHtml(p) {
     <div class="card">
       ${poster}
       <div class="info">
-        <div class="pname">${esc(p.name)}${newBadge}${gtag}${sourceBadge}${badge}${irregular}</div>
+        <div class="pname">${hl(p.name)}${newBadge}${gtag}${sourceBadge}${badge}${irregular}</div>
         <div class="pvenue">${esc(p.venue)} · ${esc(p.facility_name)}</div>
         <div class="pdate">${range}</div>
         ${cast}
+        ${story}
         ${ticketOpenHtml(p)}
         ${priceHtml(p)}
         ${bookingHtml(p)}
@@ -840,6 +937,23 @@ document.getElementById("tab-list").onclick = () => {
   document.getElementById("view-cal").classList.add("hidden");
   renderAll();
 };
+
+// 검색: 입력을 잠깐 멈추면 반영 (한글 조합 중에는 기다린다)
+(() => {
+  const input = document.getElementById("search");
+  const clear = document.getElementById("searchclear");
+  let timer = null, composing = false;
+  const apply = () => {
+    query = input.value;
+    clear.classList.toggle("show", !!query);
+    renderFilters(); renderHallSelect(); renderAll();
+  };
+  input.addEventListener("compositionstart", () => { composing = true; });
+  input.addEventListener("compositionend", () => { composing = false; clearTimeout(timer); timer = setTimeout(apply, 200); });
+  input.addEventListener("input", () => { if (composing) return; clearTimeout(timer); timer = setTimeout(apply, 200); });
+  input.addEventListener("keydown", e => { if (e.key === "Enter") { clearTimeout(timer); apply(); input.blur(); } });
+  clear.onclick = () => { input.value = ""; apply(); input.focus(); };
+})();
 
 load();
 

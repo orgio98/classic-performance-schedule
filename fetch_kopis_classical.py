@@ -488,6 +488,8 @@ def fetch_detail(mt20id: str) -> dict:
         "poster": text("poster"),
         "cast": text("prfcast"),
         "crew": text("prfcrew"),
+        # 공연 소개(줄거리). 클래식은 연주곡목이 여기에 적히는 경우가 있어 검색에 쓴다.
+        "story": re.sub(r"\s+", " ", text("sty"))[:2000],
         "runtime": text("prfruntime"),
         "age": text("prfage"),
         "company": text("entrpsnmH"),
