@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:44:48",
+  "generated_at": "2026-12-05T02:59:15",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -8,30 +8,6 @@
     "seoul_phil_fallback": "https://www.seoulphil.or.kr/srvc/bbs/1/detail?dynmPstNo=1186"
   },
   "performances": [
-    {
-      "id": "예술의전당:SN78416",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (인춘아트홀)",
-      "name": "이야기가 있는 김수연 바이올린 독주회",
-      "start_date": "20261204",
-      "end_date": "20261204",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=78416",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=78416"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true,
-      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/b739848788be4ea8aebf316d37ae3b11"
-    },
     {
       "id": "예술의전당:SN78415",
       "venue": "예술의전당",
@@ -415,7 +391,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/549cc1380989403d981dd1d5c50ac334"
     },
     {
       "id": "예술의전당:SN80992",
@@ -1091,7 +1067,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/e92ea156ab324fd1a93f07b4899892d6"
     },
     {
       "id": "예술의전당:SN82301",
@@ -2148,7 +2124,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/0e91a04ced6845d6a1c5ea3f52c5958c"
     },
     {
       "id": "예술의전당:SN82515",
@@ -3669,30 +3645,6 @@
       "poster": ""
     },
     {
-      "id": "예술의전당:SN82331",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "name": "권마리 피아노 독주회",
-      "start_date": "20270309",
-      "end_date": "20270309",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=82331",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82331"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true,
-      "poster": ""
-    },
-    {
       "id": "예술의전당:SN82416",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (리사이틀홀)",
@@ -4290,7 +4242,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/2ff6a3a8f22a474d9ab7eaff3d9eeea8"
     },
     {
       "id": "예술의전당:SN87263",
@@ -8166,7 +8118,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/6c2532c1c9d44b5e8ffd767fadc4911e"
     },
     {
       "id": "예술의전당:SN85244",
@@ -13287,7 +13239,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/9556f6ef720344b490265ec5b3fa1128"
     },
     {
       "id": "예술의전당:SN85043",
@@ -19104,7 +19056,7 @@
       ],
       "is_kopis": false,
       "classical_verified": true,
-      "poster": ""
+      "poster": "https://www.sac.or.kr/site/main/file/thumbnail/uu/f9b95f6884104335b9cdc846293ce0cf"
     },
     {
       "id": "예술의전당:SN87160",
