@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6157cc"/>
+      <stop offset="1" stop-color="#453c9e"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- 달력 카드 -->
+  <rect x="112" y="132" width="288" height="272" rx="40" fill="#ffffff"/>
+  <path d="M112 172a40 40 0 0 1 40-40h208a40 40 0 0 1 40 40v28H112z" fill="#e3e0f8"/>
+  <rect x="176" y="108" width="20" height="52" rx="10" fill="#ffffff" stroke="#453c9e" stroke-width="6"/>
+  <rect x="316" y="108" width="20" height="52" rx="10" fill="#ffffff" stroke="#453c9e" stroke-width="6"/>
+  <!-- 이어진 8분음표 두 개 -->
+  <g fill="#534ab7">
+    <polygon points="221,234 337,211 337,243 221,266"/>
+    <rect x="221" y="240" width="16" height="122"/>
+    <rect x="321" y="220" width="16" height="122"/>
+    <ellipse cx="206" cy="360" rx="31" ry="23" transform="rotate(-20 206 360)"/>
+    <ellipse cx="306" cy="340" rx="31" ry="23" transform="rotate(-20 306 340)"/>
+  </g>
+</svg>
