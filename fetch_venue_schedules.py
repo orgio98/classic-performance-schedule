@@ -450,7 +450,6 @@ def collect_lotte_year(lo, hi):
                 item["genre"] = g
                 item["classical_verified"] = verified
                 item["production_type"] = day.get("ProductionTypeName") or ""
-                item["poster"] = abs_url(LOTTE_BASE, day.get("ImageUrl"))
                 item["booking_links"] = [{"name": "롯데콘서트홀", "url": url}]
                 items[item["id"]] = item
 
@@ -521,7 +520,6 @@ def collect_sac(lo, hi):
                 item["facility_name"] = hall_label("예술의전당", row["place"].split(",")[0])
                 item["genre"] = g
                 item["classical_verified"] = verified
-                item["poster"] = abs_url(SAC_BASE, row["image"])
                 item["booking_links"] = [{"name": "예술의전당", "url": link}]
                 items[item["id"]] = item
     print(f"[예술의전당] 공식 연간 일정 {len(items)}건 ({ok}/{calls}개 요청 성공)")
@@ -878,6 +876,9 @@ def main():
     items = filter_classical(items)
     items = drop_kopis_duplicates(items)
     items = dedupe_items(items)
+    # 공연장 포스터(디자인 저작물)는 저장·표시하지 않는다. 이전 수집분에 남은 것도 지운다.
+    for p in items:
+        p.pop("poster", None)
     items = sorted(
         items,
         key=lambda p: (p.get("start_date", ""), p.get("venue", ""), p.get("name", "")),
