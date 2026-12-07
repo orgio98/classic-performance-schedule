@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:19:49",
+  "generated_at": "2026-12-07T02:30:04",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -8,29 +8,6 @@
     "seoul_phil_fallback": "https://www.seoulphil.or.kr/srvc/bbs/1/detail?dynmPstNo=1186"
   },
   "performances": [
-    {
-      "id": "예술의전당:SN84173",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (인춘아트홀)",
-      "name": "박민혜 피아노 독주회",
-      "start_date": "20261206",
-      "end_date": "20261206",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=84173",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=84173"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
     {
       "id": "예술의전당:SN78773",
       "venue": "예술의전당",
@@ -1554,6 +1531,30 @@
       ],
       "is_kopis": false,
       "classical_verified": true
+    },
+    {
+      "id": "롯데콘서트홀:20270211:고전과낭만사이베토벤차이코프스키",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "고전과 낭만사이 <베토벤&차이코프스키>",
+      "start_date": "20270211",
+      "end_date": "20270211",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261319",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261319"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "대관"
     },
     {
       "id": "예술의전당:SN86564",
