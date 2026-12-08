@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:30:04",
+  "generated_at": "2026-12-08T07:12:06",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -55,28 +55,26 @@
       "classical_verified": true
     },
     {
-      "id": "롯데콘서트홀:20261210:대한민국해군군악대창설80주년기념연주회",
-      "venue": "롯데콘서트홀",
-      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
-      "name": "대한민국 해군 군악대 창설 80주년 기념연주회",
+      "id": "고양아람누리:20261210:고양시립합창단제86회정기연주회",
+      "venue": "고양아람누리",
+      "facility_name": "고양아람누리",
+      "name": "고양시립합창단 제86회 정기연주회",
       "start_date": "20261210",
       "end_date": "20261210",
       "specific_dates": [],
       "time": "",
-      "genre": "실내악·독주",
+      "genre": "합창",
       "genre_guessed": false,
-      "source": "롯데콘서트홀",
+      "source": "고양아람누리",
       "source_type": "venue_schedule",
-      "source_url": "https://www.lotteconcerthall.com/product/performance/261316",
+      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
       "booking_links": [
         {
-          "name": "롯데콘서트홀",
-          "url": "https://www.lotteconcerthall.com/product/performance/261316"
+          "name": "고양아람누리",
+          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
         }
       ],
-      "is_kopis": false,
-      "classical_verified": true,
-      "production_type": "대관"
+      "is_kopis": false
     },
     {
       "id": "예술의전당:SN81054",
@@ -100,6 +98,28 @@
       ],
       "is_kopis": false,
       "classical_verified": true
+    },
+    {
+      "id": "고양아람누리:20261211:경기에듀오케스트라제6회정기연주회",
+      "venue": "고양아람누리",
+      "facility_name": "고양아람누리",
+      "name": "경기에듀오케스트라 제 6회 정기연주회",
+      "start_date": "20261211",
+      "end_date": "20261211",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "고양아람누리",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
+      "booking_links": [
+        {
+          "name": "고양아람누리",
+          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
+        }
+      ],
+      "is_kopis": false
     },
     {
       "id": "예술의전당:SN86292",
@@ -215,6 +235,31 @@
       ],
       "is_kopis": false,
       "classical_verified": true
+    },
+    {
+      "id": "고양아람누리:20261216:2026고양월드클래식패키지패키지",
+      "venue": "고양아람누리",
+      "facility_name": "고양아람누리",
+      "name": "2026 고양월드클래식 패키지 [패키지]",
+      "start_date": "20261216",
+      "end_date": "20261220",
+      "specific_dates": [
+        "20261216",
+        "20261220"
+      ],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "고양아람누리",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
+      "booking_links": [
+        {
+          "name": "고양아람누리",
+          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
+        }
+      ],
+      "is_kopis": false
     },
     {
       "id": "예술의전당:SN74853",
@@ -424,6 +469,28 @@
       "classical_verified": true
     },
     {
+      "id": "고양아람누리:20261224:이탈리아음악협회28회2026년정기음악회",
+      "venue": "고양아람누리",
+      "facility_name": "고양아람누리",
+      "name": "이탈리아음악협회-2.8회 2026년 정기음악회",
+      "start_date": "20261224",
+      "end_date": "20261224",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "고양아람누리",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
+      "booking_links": [
+        {
+          "name": "고양아람누리",
+          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
+        }
+      ],
+      "is_kopis": false
+    },
+    {
       "id": "예술의전당:SN77198",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
@@ -562,6 +629,28 @@
       "classical_verified": true
     },
     {
+      "id": "고양아람누리:20261229:제23회신일중학교mnemosynewindorchestra정기연주회",
+      "venue": "고양아람누리",
+      "facility_name": "고양아람누리",
+      "name": "제23회 신일중학교 Mnemosyne Wind Orchestra 정기연주회",
+      "start_date": "20261229",
+      "end_date": "20261229",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "고양아람누리",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
+      "booking_links": [
+        {
+          "name": "고양아람누리",
+          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
+        }
+      ],
+      "is_kopis": false
+    },
+    {
       "id": "예술의전당:SN77512",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
@@ -579,29 +668,6 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77512"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
-      "id": "예술의전당:SN77853",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (리사이틀홀)",
-      "name": "정영안 첼로 독주회",
-      "start_date": "20261229",
-      "end_date": "20261229",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77853",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77853"
         }
       ],
       "is_kopis": false,
@@ -934,29 +1000,6 @@
       "classical_verified": true
     },
     {
-      "id": "예술의전당:SN82526",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "name": "CMS ROUND-TABLE의 친절한 클래식 “String Variations”",
-      "start_date": "20270116",
-      "end_date": "20270116",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=82526",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82526"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
       "id": "예술의전당:SN82235",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (리사이틀홀)",
@@ -1145,7 +1188,7 @@
       "id": "예술의전당:SN87264",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "name": "비올리스트 이지은 & 클래식기타리스트 김성진 듀오 리사이틀",
+      "name": "비올리스트 이지은과 함께하는 두 현의 대화",
       "start_date": "20270119",
       "end_date": "20270119",
       "specific_dates": [],
@@ -1274,29 +1317,6 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82357"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
-      "id": "예술의전당:SN82525",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (리사이틀홀)",
-      "name": "이재영 귀국 피아노 독주회",
-      "start_date": "20270121",
-      "end_date": "20270121",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=82525",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82525"
         }
       ],
       "is_kopis": false,
@@ -2550,7 +2570,7 @@
       "id": "예술의전당:SN80507",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (콘서트홀)",
-      "name": "이반 피셔 & 부다페스트 페스티벌 오케스트라 I",
+      "name": "이반 피셔 & 부다페스트 페스티벌 오케스트라 (2/24)",
       "start_date": "20270224",
       "end_date": "20270224",
       "specific_dates": [],
@@ -2804,7 +2824,7 @@
       "id": "예술의전당:SN82728",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (콘서트홀)",
-      "name": "이반 피셔 & 부다페스트 페스티벌 오케스트라 II",
+      "name": "이반 피셔 & 부다페스트 페스티벌 오케스트라 (2/27)",
       "start_date": "20270227",
       "end_date": "20270227",
       "specific_dates": [],
@@ -4093,6 +4113,30 @@
       "classical_verified": true
     },
     {
+      "id": "롯데콘서트홀:20270318:2027롯콘마티네홍진호의첼로유니버스",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "2027 롯콘 마티네 <홍진호의 첼로 유니버스>",
+      "start_date": "20270318",
+      "end_date": "20270318",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261303",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261303"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "기획"
+    },
+    {
       "id": "예술의전당:SN80557",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (콘서트홀)",
@@ -4692,6 +4736,30 @@
       "classical_verified": true
     },
     {
+      "id": "롯데콘서트홀:20270327:2027롯콘마티네홍진호의첼로유니버스",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "2027 롯콘 마티네 <홍진호의 첼로 유니버스>",
+      "start_date": "20270327",
+      "end_date": "20270327",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261303",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261303"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "기획"
+    },
+    {
       "id": "롯데콘서트홀:20270327:kbs교향악단제836회정기연주회327",
       "venue": "롯데콘서트홀",
       "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
@@ -4945,6 +5013,30 @@
       "is_kopis": false,
       "classical_verified": true,
       "production_type": "대관"
+    },
+    {
+      "id": "롯데콘서트홀:20270330:2027롯콘마티네홍진호의첼로유니버스",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "2027 롯콘 마티네 <홍진호의 첼로 유니버스>",
+      "start_date": "20270330",
+      "end_date": "20270330",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261303",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261303"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "기획"
     },
     {
       "id": "예술의전당:SN85248",
@@ -13204,6 +13296,30 @@
       "classical_verified": true
     },
     {
+      "id": "롯데콘서트홀:20270804:2027오르간오딧세이",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "2027 오르간 오딧세이",
+      "start_date": "20270804",
+      "end_date": "20270804",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261302",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261302"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "기획"
+    },
+    {
       "id": "예술의전당:SN82852",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (콘서트홀)",
@@ -14101,6 +14217,30 @@
       "classical_verified": true
     },
     {
+      "id": "롯데콘서트홀:20270815:2027오르간오딧세이",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "2027 오르간 오딧세이",
+      "start_date": "20270815",
+      "end_date": "20270815",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261302",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261302"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "기획"
+    },
+    {
       "id": "예술의전당:SN86566",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (IBK챔버홀)",
@@ -14630,6 +14770,54 @@
       ],
       "is_kopis": false,
       "classical_verified": true
+    },
+    {
+      "id": "롯데콘서트홀:20270830:2027오르간오딧세이",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "2027 오르간 오딧세이",
+      "start_date": "20270830",
+      "end_date": "20270830",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261302",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261302"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "기획"
+    },
+    {
+      "id": "롯데콘서트홀:20270831:2027오르간오딧세이",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "2027 오르간 오딧세이",
+      "start_date": "20270831",
+      "end_date": "20270831",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261302",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261302"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "기획"
     },
     {
       "id": "예술의전당:SN85188",
