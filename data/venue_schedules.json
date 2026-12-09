@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:12:06",
+  "generated_at": "2026-12-09T05:27:43",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -8,29 +8,6 @@
     "seoul_phil_fallback": "https://www.seoulphil.or.kr/srvc/bbs/1/detail?dynmPstNo=1186"
   },
   "performances": [
-    {
-      "id": "예술의전당:SN78773",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (인춘아트홀)",
-      "name": "최유리 서영빈 피아노 듀오 리사이틀",
-      "start_date": "20261208",
-      "end_date": "20261208",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=78773",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=78773"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
     {
       "id": "예술의전당:SN84093",
       "venue": "예술의전당",
@@ -423,6 +400,30 @@
       "classical_verified": true
     },
     {
+      "id": "롯데콘서트홀:20261221:소아암환우돕기ksc신인아티스트콘서트",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "소아암 환우 돕기 KSC 신인 아티스트 콘서트",
+      "start_date": "20261221",
+      "end_date": "20261221",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261326",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261326"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "대관"
+    },
+    {
       "id": "예술의전당:SN84172",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
@@ -677,7 +678,7 @@
       "id": "예술의전당:SN80032",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "name": "카메라타 안티콰 서울이 전하는 바로크음악 송년음악회",
+      "name": "카메라타 안티콰 서울이 전하는 바로크음악 나눔 송년음악회",
       "start_date": "20261229",
       "end_date": "20261229",
       "specific_dates": [],
@@ -2294,7 +2295,7 @@
       "id": "예술의전당:SN85254",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "name": "박지윤 바이올린 리사이틀- 베토벤 서거 200주년 기념",
+      "name": "박지윤 바이올린 리사이틀",
       "start_date": "20270220",
       "end_date": "20270220",
       "specific_dates": [],
