@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:26:52",
+  "generated_at": "2026-12-11T10:58:47",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -8,29 +8,6 @@
     "seoul_phil_fallback": "https://www.seoulphil.or.kr/srvc/bbs/1/detail?dynmPstNo=1186"
   },
   "performances": [
-    {
-      "id": "예술의전당:SN81054",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (인춘아트홀)",
-      "name": "장문영 바이올린 독주회 \"모차르트 소나타 전곡 시리즈 I\"",
-      "start_date": "20261210",
-      "end_date": "20261210",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=81054",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=81054"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
     {
       "id": "예술의전당:SN86292",
       "venue": "예술의전당",
@@ -99,30 +76,6 @@
       ],
       "is_kopis": false,
       "classical_verified": true
-    },
-    {
-      "id": "롯데콘서트홀:20261215:더스테이지오브윈터",
-      "venue": "롯데콘서트홀",
-      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
-      "name": "더 스테이지 오브 윈터",
-      "start_date": "20261215",
-      "end_date": "20261215",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "롯데콘서트홀",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.lotteconcerthall.com/product/performance/261325",
-      "booking_links": [
-        {
-          "name": "롯데콘서트홀",
-          "url": "https://www.lotteconcerthall.com/product/performance/261325"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true,
-      "production_type": "대관"
     },
     {
       "id": "예술의전당:SN77856",
@@ -1051,29 +1004,6 @@
       "classical_verified": true
     },
     {
-      "id": "예술의전당:SN87117",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "name": "소프라노 박하나 독창회",
-      "start_date": "20270120",
-      "end_date": "20270120",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=87117",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87117"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
       "id": "예술의전당:SN82300",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (리사이틀홀)",
@@ -1325,30 +1255,6 @@
       ],
       "is_kopis": false,
       "classical_verified": true
-    },
-    {
-      "id": "롯데콘서트홀:20270211:고전과낭만사이베토벤차이코프스키",
-      "venue": "롯데콘서트홀",
-      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
-      "name": "고전과 낭만사이 <베토벤&차이코프스키>",
-      "start_date": "20270211",
-      "end_date": "20270211",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "롯데콘서트홀",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.lotteconcerthall.com/product/performance/261319",
-      "booking_links": [
-        {
-          "name": "롯데콘서트홀",
-          "url": "https://www.lotteconcerthall.com/product/performance/261319"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true,
-      "production_type": "대관"
     },
     {
       "id": "예술의전당:SN86564",
@@ -1607,7 +1513,7 @@
       "id": "예술의전당:SN80510",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (콘서트홀)",
-      "name": "코리안챔버오케스트라 신년음악회",
+      "name": "코리안챔버오케스트라 2027 신년음악회",
       "start_date": "20270213",
       "end_date": "20270213",
       "specific_dates": [],
@@ -1782,29 +1688,6 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82076"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
-      "id": "예술의전당:SN82752",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (콘서트홀)",
-      "name": "김응수 & 카메라타 솔 <겹의 미학> 시리즈 4: Beethoven",
-      "start_date": "20270216",
-      "end_date": "20270216",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=82752",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82752"
         }
       ],
       "is_kopis": false,
@@ -8571,6 +8454,30 @@
       "classical_verified": true
     },
     {
+      "id": "롯데콘서트홀:20270522:함신익과심포니송마스터즈시리즈iii쇼스타코비치와코다이",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "함신익과 심포니 송 마스터즈 시리즈 III <쇼스타코비치와 코다이>",
+      "start_date": "20270522",
+      "end_date": "20270522",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261310",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261310"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "대관"
+    },
+    {
       "id": "예술의전당:SN82048",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
@@ -12145,6 +12052,30 @@
       "classical_verified": true
     },
     {
+      "id": "롯데콘서트홀:20270710:함신익과심포니송마스터즈시리즈iv쇼스타코비치교향곡10번",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "함신익과 심포니 송 마스터즈 시리즈 IV <쇼스타코비치 교향곡 10번>",
+      "start_date": "20270710",
+      "end_date": "20270710",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261311",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261311"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "대관"
+    },
+    {
       "id": "예술의전당:SN80596",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (콘서트홀)",
@@ -14686,6 +14617,30 @@
       "classical_verified": true
     },
     {
+      "id": "롯데콘서트홀:20270902:함신익과심포니송마스터즈시리즈v말러교향곡5번",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "함신익과 심포니 송 마스터즈 시리즈 V <말러 교향곡 5번>",
+      "start_date": "20270902",
+      "end_date": "20270902",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261312",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261312"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "대관"
+    },
+    {
       "id": "예술의전당:SN80492",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (콘서트홀)",
@@ -15601,29 +15556,6 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=84898"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
-      "id": "예술의전당:SN80470",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (콘서트홀)",
-      "name": "유자 왕 피아노 리사이틀",
-      "start_date": "20270925",
-      "end_date": "20270925",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=80470",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80470"
         }
       ],
       "is_kopis": false,
@@ -17862,6 +17794,30 @@
       "classical_verified": true
     },
     {
+      "id": "롯데콘서트홀:20271030:함신익과심포니송마스터즈시리즈vi엘가의수수께끼",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "함신익과 심포니 송 마스터즈 시리즈 VI <엘가의 수수께끼>",
+      "start_date": "20271030",
+      "end_date": "20271030",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261313",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261313"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "대관"
+    },
+    {
       "id": "예술의전당:SN80464",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (콘서트홀)",
@@ -19292,6 +19248,30 @@
       "classical_verified": true
     },
     {
+      "id": "롯데콘서트홀:20271125:함신익과심포니송마스터즈시리즈vii브람스페스티벌",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "함신익과 심포니 송 마스터즈 시리즈 VII <브람스 페스티벌>",
+      "start_date": "20271125",
+      "end_date": "20271125",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261315",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261315"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "대관"
+    },
+    {
       "id": "예술의전당:SN80054",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (콘서트홀)",
@@ -19843,6 +19823,30 @@
       ],
       "is_kopis": false,
       "classical_verified": true
+    },
+    {
+      "id": "롯데콘서트홀:20271202:함신익과심포니송마스터즈시리즈viii송년음악회",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "함신익과 심포니 송 마스터즈 시리즈 VIII <송년 음악회>",
+      "start_date": "20271202",
+      "end_date": "20271202",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261314",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261314"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "대관"
     },
     {
       "id": "예술의전당:SN82372",
