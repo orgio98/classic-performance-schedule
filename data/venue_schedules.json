@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:58:47",
+  "generated_at": "2026-12-12T11:07:15",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -26,29 +26,6 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=86292"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
-      "id": "예술의전당:SN79992",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (인춘아트홀)",
-      "name": "박혜미 피아노 독주회",
-      "start_date": "20261211",
-      "end_date": "20261211",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=79992",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=79992"
         }
       ],
       "is_kopis": false,
@@ -533,6 +510,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77852"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "예술의전당:SN79145",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (콘서트홀)",
+      "name": "신년음악회",
+      "start_date": "20270106",
+      "end_date": "20270106",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=79145",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=79145"
         }
       ],
       "is_kopis": false,
@@ -8452,30 +8452,6 @@
       ],
       "is_kopis": false,
       "classical_verified": true
-    },
-    {
-      "id": "롯데콘서트홀:20270522:함신익과심포니송마스터즈시리즈iii쇼스타코비치와코다이",
-      "venue": "롯데콘서트홀",
-      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
-      "name": "함신익과 심포니 송 마스터즈 시리즈 III <쇼스타코비치와 코다이>",
-      "start_date": "20270522",
-      "end_date": "20270522",
-      "specific_dates": [],
-      "time": "",
-      "genre": "오케스트라",
-      "genre_guessed": false,
-      "source": "롯데콘서트홀",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.lotteconcerthall.com/product/performance/261310",
-      "booking_links": [
-        {
-          "name": "롯데콘서트홀",
-          "url": "https://www.lotteconcerthall.com/product/performance/261310"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true,
-      "production_type": "대관"
     },
     {
       "id": "예술의전당:SN82048",
@@ -21066,6 +21042,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=85332"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "예술의전당:SN87442",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (콘서트홀)",
+      "name": "국립심포니오케스트라 시즌 오프닝 콘서트",
+      "start_date": "20280111",
+      "end_date": "20280111",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=87442",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87442"
         }
       ],
       "is_kopis": false,
