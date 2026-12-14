@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:06:54",
+  "generated_at": "2026-12-14T09:34:24",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -8,52 +8,6 @@
     "seoul_phil_fallback": "https://www.seoulphil.or.kr/srvc/bbs/1/detail?dynmPstNo=1186"
   },
   "performances": [
-    {
-      "id": "예술의전당:SN86292",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (오페라극장)",
-      "name": "2026 예술의전당 & 국립발레단 <호두까기인형>",
-      "start_date": "20261211",
-      "end_date": "20261227",
-      "specific_dates": [],
-      "time": "",
-      "genre": "발레·무용",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=86292",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=86292"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
-      "id": "예술의전당:SN77276",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (인춘아트홀)",
-      "name": "신지은 피아노 독주회",
-      "start_date": "20261213",
-      "end_date": "20261213",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77276",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77276"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
     {
       "id": "예술의전당:SN77856",
       "venue": "예술의전당",
@@ -99,31 +53,6 @@
       ],
       "is_kopis": false,
       "classical_verified": true
-    },
-    {
-      "id": "고양아람누리:20261216:2026고양월드클래식패키지패키지",
-      "venue": "고양아람누리",
-      "facility_name": "고양아람누리",
-      "name": "2026 고양월드클래식 패키지 [패키지]",
-      "start_date": "20261216",
-      "end_date": "20261220",
-      "specific_dates": [
-        "20261216",
-        "20261220"
-      ],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "고양아람누리",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
-      "booking_links": [
-        {
-          "name": "고양아람누리",
-          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
-        }
-      ],
-      "is_kopis": false
     },
     {
       "id": "예술의전당:SN74853",
@@ -334,28 +263,6 @@
       "classical_verified": true
     },
     {
-      "id": "고양아람누리:20261224:이탈리아음악협회28회2026년정기음악회",
-      "venue": "고양아람누리",
-      "facility_name": "고양아람누리",
-      "name": "이탈리아음악협회-2.8회 2026년 정기음악회",
-      "start_date": "20261224",
-      "end_date": "20261224",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "고양아람누리",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
-      "booking_links": [
-        {
-          "name": "고양아람누리",
-          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
-        }
-      ],
-      "is_kopis": false
-    },
-    {
       "id": "예술의전당:SN77198",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
@@ -471,28 +378,6 @@
       "classical_verified": true
     },
     {
-      "id": "고양아람누리:20261229:제23회신일중학교mnemosynewindorchestra정기연주회",
-      "venue": "고양아람누리",
-      "facility_name": "고양아람누리",
-      "name": "제23회 신일중학교 Mnemosyne Wind Orchestra 정기연주회",
-      "start_date": "20261229",
-      "end_date": "20261229",
-      "specific_dates": [],
-      "time": "",
-      "genre": "오케스트라",
-      "genre_guessed": false,
-      "source": "고양아람누리",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
-      "booking_links": [
-        {
-          "name": "고양아람누리",
-          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
-        }
-      ],
-      "is_kopis": false
-    },
-    {
       "id": "예술의전당:SN77512",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
@@ -579,6 +464,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77852"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "예술의전당:SN79145",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (콘서트홀)",
+      "name": "2027 신년음악회",
+      "start_date": "20270106",
+      "end_date": "20270106",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=79145",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=79145"
         }
       ],
       "is_kopis": false,
@@ -797,29 +705,6 @@
       "classical_verified": true
     },
     {
-      "id": "예술의전당:SN82527",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (리사이틀홀)",
-      "name": "박정로 귀국 피아노 독주회",
-      "start_date": "20270114",
-      "end_date": "20270114",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=82527",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82527"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
       "id": "예술의전당:SN80599",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (콘서트홀)",
@@ -956,28 +841,6 @@
       ],
       "is_kopis": false,
       "classical_verified": true
-    },
-    {
-      "id": "고양아람누리:20270119:2027아람누리신년음악회정명훈정경화kbs교향악단",
-      "venue": "고양아람누리",
-      "facility_name": "고양아람누리",
-      "name": "2027 아람누리 신년음악회 - 정명훈 & 정경화 KBS교향악단",
-      "start_date": "20270119",
-      "end_date": "20270119",
-      "specific_dates": [],
-      "time": "",
-      "genre": "오케스트라",
-      "genre_guessed": false,
-      "source": "고양아람누리",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
-      "booking_links": [
-        {
-          "name": "고양아람누리",
-          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
-        }
-      ],
-      "is_kopis": false
     },
     {
       "id": "예술의전당:SN82428",
@@ -1599,28 +1462,6 @@
       ],
       "is_kopis": false,
       "classical_verified": true
-    },
-    {
-      "id": "고양아람누리:20270214:지브리ost콘서트디오케스트라",
-      "venue": "고양아람누리",
-      "facility_name": "고양아람누리",
-      "name": "지브리 OST 콘서트 : 디 오케스트라",
-      "start_date": "20270214",
-      "end_date": "20270214",
-      "specific_dates": [],
-      "time": "",
-      "genre": "오케스트라",
-      "genre_guessed": false,
-      "source": "고양아람누리",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
-      "booking_links": [
-        {
-          "name": "고양아람누리",
-          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
-        }
-      ],
-      "is_kopis": false
     },
     {
       "id": "예술의전당:SN87286",
