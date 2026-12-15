@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:34:24",
+  "generated_at": "2026-12-15T15:29:05",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -889,29 +889,6 @@
       "classical_verified": true
     },
     {
-      "id": "예술의전당:SN80572",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (콘서트홀)",
-      "name": "국립심포니오케스트라 시즌 오프닝 콘서트",
-      "start_date": "20270120",
-      "end_date": "20270120",
-      "specific_dates": [],
-      "time": "",
-      "genre": "오케스트라",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=80572",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80572"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
       "id": "예술의전당:SN82079",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
@@ -981,6 +958,30 @@
       "classical_verified": true
     },
     {
+      "id": "롯데콘서트홀:20270122:2027대원문화재단신년음악회",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "2027 대원문화재단 신년음악회",
+      "start_date": "20270122",
+      "end_date": "20270122",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261329",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261329"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "대관"
+    },
+    {
       "id": "예술의전당:SN82524",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (IBK챔버홀)",
@@ -1030,7 +1031,7 @@
       "id": "예술의전당:SN82078",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
-      "name": "제7회 클라비어 디아몬트 피아노 앙상블 정기연주회",
+      "name": "제7회 클라비어 디아몬트 피아노 앙상블 정기연주회 - Beyond Classic",
       "start_date": "20270122",
       "end_date": "20270122",
       "specific_dates": [],
@@ -1186,6 +1187,30 @@
       ],
       "is_kopis": false,
       "classical_verified": true
+    },
+    {
+      "id": "롯데콘서트홀:20270209:지브리디즈니오케스트라콘서트with유진박",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "name": "지브리 & 디즈니 오케스트라 콘서트 with 유진박",
+      "start_date": "20270209",
+      "end_date": "20270209",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.lotteconcerthall.com/product/performance/261327",
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261327"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true,
+      "production_type": "대관"
     },
     {
       "id": "예술의전당:SN86564",
@@ -1763,29 +1788,6 @@
       "classical_verified": true
     },
     {
-      "id": "예술의전당:SN80558",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (콘서트홀)",
-      "name": "국립심포니오케스트라 제269회 정기연주회 <로맨틱 스피릿 I>",
-      "start_date": "20270219",
-      "end_date": "20270219",
-      "specific_dates": [],
-      "time": "",
-      "genre": "오케스트라",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=80558",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80558"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
       "id": "예술의전당:SN82231",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (리사이틀홀)",
@@ -2181,7 +2183,7 @@
       "id": "예술의전당:SN84647",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
-      "name": "피아노 앙상블 Op.3 창단연주회 ‘세상의 모든 협주곡’",
+      "name": "피아노 앙상블 Opus 3 창단 연주회 ‘세상의 모든 협주곡’",
       "start_date": "20270224",
       "end_date": "20270224",
       "specific_dates": [],
@@ -2826,29 +2828,6 @@
       "is_kopis": false,
       "classical_verified": true,
       "production_type": "대관"
-    },
-    {
-      "id": "예술의전당:SN82508",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "name": "국립심포니오케스트라 베토벤 서거 200주기 기념 : 실내악 시리즈 I",
-      "start_date": "20270305",
-      "end_date": "20270305",
-      "specific_dates": [],
-      "time": "",
-      "genre": "오케스트라",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=82508",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82508"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
     },
     {
       "id": "예술의전당:SN82352",
@@ -3696,29 +3675,6 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82720"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
-      "id": "예술의전당:SN80557",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (콘서트홀)",
-      "name": "국립심포니오케스트라 제270회 정기연주회 <셰익스피어 인스퍼레이션>",
-      "start_date": "20270318",
-      "end_date": "20270318",
-      "specific_dates": [],
-      "time": "",
-      "genre": "오케스트라",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=80557",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80557"
         }
       ],
       "is_kopis": false,
