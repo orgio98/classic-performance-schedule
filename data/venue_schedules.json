@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:38:03",
+  "generated_at": "2026-12-17T01:53:16",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -8,29 +8,6 @@
     "seoul_phil_fallback": "https://www.seoulphil.or.kr/srvc/bbs/1/detail?dynmPstNo=1186"
   },
   "performances": [
-    {
-      "id": "예술의전당:SN74853",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (콘서트홀)",
-      "name": "고잉홈프로젝트 X 쇼스타코비치 전곡: 교향곡 14번",
-      "start_date": "20261216",
-      "end_date": "20261216",
-      "specific_dates": [],
-      "time": "",
-      "genre": "오케스트라",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=74853",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=74853"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
     {
       "id": "예술의전당:SN81052",
       "venue": "예술의전당",
