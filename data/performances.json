@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-18",
   "facilities": [
     {
       "mt10id": "FC000020",
@@ -416,7 +416,7 @@
       "posted_at": null,
       "dday": null,
       "hall": "콘서트홀",
-      "state": "예정",
+      "state": "예매",
       "price_info": "R석 300,000원 / S석 240,000원 / A석 190,000원 / B석 130,000원 / C석 70,000원",
       "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80507",
       "source": "예술의전당 선예매 티켓오픈공지"
@@ -428,7 +428,7 @@
       "posted_at": null,
       "dday": null,
       "hall": "콘서트홀",
-      "state": "예정",
+      "state": "예매",
       "price_info": "R석 300,000원 / S석 240,000원 / A석 190,000원 / B석 130,000원 / C석 70,000원",
       "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82728",
       "source": "예술의전당 선예매 티켓오픈공지"
@@ -539,7 +539,7 @@
       "schedule": "화요일 ~ 금요일(19:30), 토요일 ~ 일요일(14:00,18:30)",
       "genre_raw": "무용(서양/한국무용)",
       "state": "공연중",
-      "detail_fetched": "2026-12-14",
+      "detail_fetched": "2026-12-18",
       "venue": "예술의전당",
       "genre": "발레·무용",
       "genre_guessed": false,
@@ -619,272 +619,6 @@
         "url": "https://www.sejongpac.or.kr/portal/bbs/B0000049/view.do?nttId=50200&menuNo=200440",
         "source": "세종문화회관 티켓오픈안내"
       },
-      "is_new": false
-    },
-    {
-      "mt20id": "PF307440",
-      "name": "제23회 하트시각장애인체임버오케스트라 정기연주회",
-      "start_date": "20261217",
-      "end_date": "20261217",
-      "facility_name": "세종문화회관 (세종체임버홀)",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307440_261125_135137.png",
-      "cast": "이강호, 이보라, 남민경, 양지인, 엄정현, 김수진, 김담희 등",
-      "crew": "전형부, 도양희",
-      "story": "",
-      "runtime": "1시간 30분",
-      "age": "6세 이상",
-      "company": "하트시각장애인체임버오케스트라",
-      "price_text": "전석 50,000원",
-      "prices": [
-        {
-          "seat": "전석",
-          "amount": 50000,
-          "text": "전석 50,000원"
-        }
-      ],
-      "price_min": 50000,
-      "price_max": 50000,
-      "booking_links": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004953"
-        },
-        {
-          "name": "세종문화회관",
-          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37896&menuNo=200320"
-        }
-      ],
-      "schedule": "목요일(19:30)",
-      "genre_raw": "서양음악(클래식)",
-      "state": "공연예정",
-      "detail_fetched": "2026-12-13",
-      "venue": "세종문화회관",
-      "genre": "오케스트라",
-      "genre_guessed": false,
-      "is_new": false
-    },
-    {
-      "mt20id": "PF307262",
-      "name": "정재원 피아노 독주회, 해설이 있는 베토벤 소나타 전곡시리즈 Ⅶ: Waldstein & Appassionata",
-      "start_date": "20261217",
-      "end_date": "20261217",
-      "facility_name": "예술의전당 [서울] (리사이틀홀)",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307262_261123_161906.gif",
-      "cast": "정재원",
-      "crew": "",
-      "story": "",
-      "runtime": "1시간 30분",
-      "age": "만 7세 이상",
-      "company": "코바기획",
-      "price_text": "전석 30,000원",
-      "prices": [
-        {
-          "seat": "전석",
-          "amount": 30000,
-          "text": "전석 30,000원"
-        }
-      ],
-      "price_min": 30000,
-      "price_max": 30000,
-      "booking_links": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016866"
-        }
-      ],
-      "schedule": "목요일(19:30)",
-      "genre_raw": "서양음악(클래식)",
-      "state": "공연중",
-      "detail_fetched": "2026-12-17",
-      "venue": "예술의전당",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "is_new": false
-    },
-    {
-      "mt20id": "PF277356",
-      "name": "서울시향 얍 판 츠베덴의 베토벤 환희의 송가 ①",
-      "start_date": "20261217",
-      "end_date": "20261217",
-      "facility_name": "예술의전당 [서울] (콘서트홀)",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF277356_261120_130743.gif",
-      "cast": "얍 판 츠베덴, 이세르게이, 최윤, 김병훈, 홍혜란, 양송미, 김성호 등",
-      "crew": "",
-      "story": "[프로그램] 슈만, 네 대의 호른과 관현악을 위한 작품 Schumann, Konzertstück for four horns in F major, Op. 86 베토벤, 교향곡 제9번 '합창' Beethoven, Symphony No. 9 in D minor, Op. 125 'Choral' * 프로그램 및 연주자가 변경될 수 있습니다. [프로그램 노트] 겨울이 찾아왔지만 아이러니하게도 이즈음 공연장에서 따스함을 느끼게 되는 이유는 그래도 올 한 해가 이렇게 무사히 지나간다는 감각을 모두가 함께하기 때문일 것이다. 그 마음을 알고 있다는 듯 얍 판 츠베덴 음악감독과 서울시향은 로베르트 슈만의 네 대의 호른과 관현악을 위한 작품으로 올해 마지막 공연을 열고자 한다. 서울시향 호른 단원들이 한겨울에 봄날 같은 선율을 전한 이후 2부에 연주할 작품은 언제나처럼 루트비히 판 베토벤의 교향곡 9번 ‘합창’이다. 과거 서울시향과 연말을 함께했던 테너 김성호, 메조소프라노 양송미, 베이스 심기환과 더불어, 소프라노 홍혜란이 서울시향과의 첫 ‘합창’ 무대에 오른다. 매년 찾아오는 작품이지만 언제나 새롭기를 바라는 마음으로 울릴 숭고한 화음이 우리 모두의 안녕을 힘차게 바랄 것이다.",
-      "runtime": "1시간 40분",
-      "age": "만 7세 이상",
-      "company": "(재) 서울시립교향악단",
-      "price_text": "R석 150,000원, S석 120,000원, A석 80,000원, B석 40,000원, C석 10,000원",
-      "prices": [
-        {
-          "seat": "R석",
-          "amount": 150000,
-          "text": "R석 150,000원"
-        },
-        {
-          "seat": "S석",
-          "amount": 120000,
-          "text": "S석 120,000원"
-        },
-        {
-          "seat": "A석",
-          "amount": 80000,
-          "text": "A석 80,000원"
-        },
-        {
-          "seat": "B석",
-          "amount": 40000,
-          "text": "B석 40,000원"
-        },
-        {
-          "seat": "C석",
-          "amount": 10000,
-          "text": "C석 10,000원"
-        }
-      ],
-      "price_min": 10000,
-      "price_max": 150000,
-      "booking_links": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=25013840"
-        },
-        {
-          "name": "예스24",
-          "url": "https://ticket.yes24.com/Perf/56247"
-        }
-      ],
-      "schedule": "목요일(19:30)",
-      "genre_raw": "서양음악(클래식)",
-      "state": "공연예정",
-      "detail_fetched": "2026-12-15",
-      "venue": "예술의전당",
-      "genre": "실내악·독주",
-      "genre_guessed": true,
-      "is_new": false
-    },
-    {
-      "mt20id": "PF304736",
-      "name": "바리톤 양준모 독창회: 삶 그리고 영혼의 노래",
-      "start_date": "20261217",
-      "end_date": "20261217",
-      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304736_261028_150605.gif",
-      "cast": "양준모, 황지희",
-      "crew": "",
-      "story": "",
-      "runtime": "1시간 30분",
-      "age": "만 7세 이상",
-      "company": "콘서트디자인",
-      "price_text": "R석 70,000원, S석 50,000원, A석 30,000원",
-      "prices": [
-        {
-          "seat": "R석",
-          "amount": 70000,
-          "text": "R석 70,000원"
-        },
-        {
-          "seat": "S석",
-          "amount": 50000,
-          "text": "S석 50,000원"
-        },
-        {
-          "seat": "A석",
-          "amount": 30000,
-          "text": "A석 30,000원"
-        }
-      ],
-      "price_min": 30000,
-      "price_max": 70000,
-      "booking_links": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015339"
-        }
-      ],
-      "schedule": "목요일(19:30)",
-      "genre_raw": "서양음악(클래식)",
-      "state": "공연예정",
-      "detail_fetched": "2026-12-11",
-      "venue": "예술의전당",
-      "genre": "실내악·독주",
-      "genre_guessed": true,
-      "is_new": false
-    },
-    {
-      "mt20id": "PF299383",
-      "name": "한경아르떼필하모닉 송년음악회",
-      "start_date": "20261217",
-      "end_date": "20261217",
-      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF299383_260826_105613.jpg",
-      "cast": "홍석원, 이윤정, 김효나, 김정훈, 김서원 등",
-      "crew": "",
-      "story": "[PROGRAM] 1부 Verdi, Nabucco : Overture 베르디, <나부코> 서곡 Verdi, <Rigoletto> La donna è mobile 베르디, <리골레토> 중 ‘여자의 마음’ Verdi, <La Traviata> È strano... Ah, fors’è lui... 베르디, <라 트라비아타> 중 ‘아 그이였던가’ Bizet, Carmen : Intermezzo 비제, <카르멘> 간주곡 Bizet, <Carmen> Les tringles des sistres tintaient (Chanson bohème) 비제, <카르멘> 중 ’집시의 노래‘ Bizet, <Carmen> Toreador 비제, <카르멘> 중 ’투우사의 노래‘ 2부 Jin Seok Choi, ‘In the Wake of Beethoven’ for Orchestra 최진석, 관현악을 위한 ‘베토벤의 뒤를 따라’ Beethoven, Symphony No.9 in D minor, Op.125 베토벤, 교향곡 제9번 ‘합창’",
-      "runtime": "2시간",
-      "age": "만 7세 이상",
-      "company": "한경arteTV, 한경닷컴, 한국경제신문",
-      "price_text": "R석 100,000원, S석 70,000원, A석 50,000원, B석 30,000원, 시야방해 R석 70,000원, 시야방해 S석 49,000원, 시야방해 A석 35,000원",
-      "prices": [
-        {
-          "seat": "R석",
-          "amount": 100000,
-          "text": "R석 100,000원"
-        },
-        {
-          "seat": "S석",
-          "amount": 70000,
-          "text": "S석 70,000원"
-        },
-        {
-          "seat": "A석",
-          "amount": 50000,
-          "text": "A석 50,000원"
-        },
-        {
-          "seat": "B석",
-          "amount": 30000,
-          "text": "B석 30,000원"
-        },
-        {
-          "seat": "시야방해 R석",
-          "amount": 70000,
-          "text": "시야방해 R석 70,000원"
-        },
-        {
-          "seat": "시야방해 S석",
-          "amount": 49000,
-          "text": "시야방해 S석 49,000원"
-        },
-        {
-          "seat": "시야방해 A석",
-          "amount": 35000,
-          "text": "시야방해 A석 35,000원"
-        }
-      ],
-      "price_min": 30000,
-      "price_max": 100000,
-      "booking_links": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26012176"
-        },
-        {
-          "name": "롯데콘서트홀",
-          "url": "https://www.lotteconcerthall.com/product/performance/261186"
-        },
-        {
-          "name": "예스24",
-          "url": "https://ticket.yes24.com/Perf/59859"
-        }
-      ],
-      "schedule": "목요일(19:30)",
-      "genre_raw": "서양음악(클래식)",
-      "state": "공연예정",
-      "detail_fetched": "2026-12-13",
-      "venue": "롯데콘서트홀",
-      "genre": "오케스트라",
-      "genre_guessed": false,
       "is_new": false
     },
     {
@@ -1238,7 +972,7 @@
       "schedule": "토요일(20:00)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-11",
+      "detail_fetched": "2026-12-18",
       "venue": "예술의전당",
       "genre": "실내악·독주",
       "genre_guessed": false,
@@ -1751,7 +1485,7 @@
       "schedule": "일요일(15:00)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-11",
+      "detail_fetched": "2026-12-18",
       "venue": "고양아람누리",
       "genre": "오페라",
       "genre_guessed": false,
@@ -1992,7 +1726,7 @@
       "schedule": "화요일(19:30)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-11",
+      "detail_fetched": "2026-12-18",
       "venue": "예술의전당",
       "genre": "오케스트라",
       "genre_guessed": false,
@@ -2907,7 +2641,7 @@
       "schedule": "HOL(14:00)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-11",
+      "detail_fetched": "2026-12-18",
       "venue": "예술의전당",
       "genre": "실내악·독주",
       "genre_guessed": true,
@@ -3057,7 +2791,7 @@
       "schedule": "토요일(20:00)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-11",
+      "detail_fetched": "2026-12-18",
       "venue": "예술의전당",
       "genre": "실내악·독주",
       "genre_guessed": false,
@@ -3100,6 +2834,54 @@
       "genre": "실내악·독주",
       "genre_guessed": false,
       "is_new": false
+    },
+    {
+      "mt20id": "PF309196",
+      "name": "오퍼커션 앙상블 10주년 기념 연주회: 타악기와 썸타다",
+      "start_date": "20261226",
+      "end_date": "20261226",
+      "facility_name": "예술의전당 [서울] (콘서트홀)",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309196_261217_162307.gif",
+      "cast": "오승명 등",
+      "crew": "",
+      "story": "",
+      "runtime": "1시간 10분",
+      "age": "8세 이상",
+      "company": "(주)코리아나매니지먼트, 오퍼커션앙상블",
+      "price_text": "R석 70,000원, S석 50,000원, A석 30,000원",
+      "prices": [
+        {
+          "seat": "R석",
+          "amount": 70000,
+          "text": "R석 70,000원"
+        },
+        {
+          "seat": "S석",
+          "amount": 50000,
+          "text": "S석 50,000원"
+        },
+        {
+          "seat": "A석",
+          "amount": 30000,
+          "text": "A석 30,000원"
+        }
+      ],
+      "price_min": 30000,
+      "price_max": 70000,
+      "booking_links": [
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017780"
+        }
+      ],
+      "schedule": "토요일(17:00)",
+      "genre_raw": "서양음악(클래식)",
+      "state": "공연예정",
+      "detail_fetched": "2026-12-18",
+      "venue": "예술의전당",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "is_new": true
     },
     {
       "mt20id": "PF306445",
@@ -3171,7 +2953,7 @@
       "schedule": "토요일(20:00)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-11",
+      "detail_fetched": "2026-12-18",
       "venue": "예술의전당",
       "genre": "실내악·독주",
       "genre_guessed": false,
@@ -3276,7 +3058,7 @@
       "schedule": "일요일(14:00)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-11",
+      "detail_fetched": "2026-12-18",
       "venue": "예술의전당",
       "genre": "실내악·독주",
       "genre_guessed": false,
@@ -3640,7 +3422,7 @@
       "schedule": "화요일(20:00)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-11",
+      "detail_fetched": "2026-12-18",
       "venue": "세종문화회관",
       "genre": "실내악·독주",
       "genre_guessed": true,
@@ -4156,7 +3938,7 @@
       "schedule": "목요일(19:30)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-11",
+      "detail_fetched": "2026-12-18",
       "venue": "예술의전당",
       "genre": "실내악·독주",
       "genre_guessed": false,
@@ -4569,7 +4351,7 @@
       "schedule": "월요일(19:30)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-11",
+      "detail_fetched": "2026-12-18",
       "venue": "세종문화회관",
       "genre": "실내악·독주",
       "genre_guessed": true,
@@ -4726,7 +4508,7 @@
       "schedule": "화요일(19:30)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-11",
+      "detail_fetched": "2026-12-18",
       "venue": "롯데콘서트홀",
       "genre": "오케스트라",
       "genre_guessed": false,
@@ -5055,6 +4837,96 @@
       "is_new": false
     },
     {
+      "mt20id": "PF309169",
+      "name": "팬텀 포 테너스: 신년음악회",
+      "start_date": "20270110",
+      "end_date": "20270110",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309169_261217_144136.gif",
+      "cast": "김민석, 서영택, 정필립, 진원, 김덕기 등",
+      "crew": "",
+      "story": "",
+      "runtime": "2시간",
+      "age": "8세 이상",
+      "company": "(주)아트앤아티스트",
+      "price_text": "R석 132,000원, S석 110,000원, A석 88,000원",
+      "prices": [
+        {
+          "seat": "R석",
+          "amount": 132000,
+          "text": "R석 132,000원"
+        },
+        {
+          "seat": "S석",
+          "amount": 110000,
+          "text": "S석 110,000원"
+        },
+        {
+          "seat": "A석",
+          "amount": 88000,
+          "text": "A석 88,000원"
+        }
+      ],
+      "price_min": 88000,
+      "price_max": 132000,
+      "booking_links": [
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017643"
+        },
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261328"
+        }
+      ],
+      "schedule": "일요일(19:30)",
+      "genre_raw": "서양음악(클래식)",
+      "state": "공연예정",
+      "detail_fetched": "2026-12-18",
+      "venue": "롯데콘서트홀",
+      "genre": "실내악·독주",
+      "genre_guessed": true,
+      "is_new": true
+    },
+    {
+      "mt20id": "PF309159",
+      "name": "김정림 피아노 독주회",
+      "start_date": "20270111",
+      "end_date": "20270111",
+      "facility_name": "세종문화회관 (세종체임버홀)",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309159_261217_142457.png",
+      "cast": "김정림",
+      "crew": "",
+      "story": "",
+      "runtime": "1시간 30분",
+      "age": "7세 이상",
+      "company": "이든예술기획(주)",
+      "price_text": "전석 20,000원",
+      "prices": [
+        {
+          "seat": "전석",
+          "amount": 20000,
+          "text": "전석 20,000원"
+        }
+      ],
+      "price_min": 20000,
+      "price_max": 20000,
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38026&menuNo=200320"
+        }
+      ],
+      "schedule": "월요일(19:30)",
+      "genre_raw": "서양음악(클래식)",
+      "state": "공연예정",
+      "detail_fetched": "2026-12-18",
+      "venue": "세종문화회관",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "is_new": true
+    },
+    {
       "mt20id": "PF305446",
       "name": "이 무지치 신년음악회",
       "start_date": "20270112",
@@ -5118,6 +4990,44 @@
       "genre": "실내악·독주",
       "genre_guessed": true,
       "is_new": false
+    },
+    {
+      "mt20id": "PF309097",
+      "name": "제5회 코펙스챔버오케스트라 정기연주회",
+      "start_date": "20270112",
+      "end_date": "20270112",
+      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309097_261217_101705.gif",
+      "cast": "우정은, 이주은, 박동석, 임채연, 김태형, 이주희, 이선경 등",
+      "crew": "정재윤, 이주희, 오은정 등",
+      "story": "[프로그램] Antonio Lucio Vivaldi _Cello 정재윤 박혜준 Concerto for 2 Cellos in G minor, RV 531 Ⅰ. Allegro Ⅱ. Largo Ⅲ. Allegro Johann Sebastian Bach _Violin 김수연 우정은 Concerto for 2 Violins in D minor, BWV 1043 Ⅰ. Vivace Ⅱ. Largo, ma non tanto Ⅲ. Allegro INTERMISSION Victor August Herbert _Soprano 강혜정 “Italian Street Song” from the Operetta Naughty Marietta Johann Strauss II Frühlingsstimmen, Op. 410 Franz Joseph Haydn Symphony No. 84 in E-flat Major, Hob. I:84 Ⅰ. Largo – Allegro Ⅱ. Andante Ⅲ. Minuet – Trio Ⅳ. Finale. Vivace",
+      "runtime": "1시간 30분",
+      "age": "8세 이상",
+      "company": "코펙스챔버오케스트라",
+      "price_text": "전석 30,000원",
+      "prices": [
+        {
+          "seat": "전석",
+          "amount": 30000,
+          "text": "전석 30,000원"
+        }
+      ],
+      "price_min": 30000,
+      "price_max": 30000,
+      "booking_links": [
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017734"
+        }
+      ],
+      "schedule": "화요일(19:30)",
+      "genre_raw": "서양음악(클래식)",
+      "state": "공연예정",
+      "detail_fetched": "2026-12-18",
+      "venue": "예술의전당",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "is_new": true
     },
     {
       "mt20id": "PF308699",
@@ -6032,7 +5942,7 @@
       "schedule": "화요일(19:30)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-11",
+      "detail_fetched": "2026-12-18",
       "venue": "세종문화회관",
       "genre": "실내악·독주",
       "genre_guessed": false,
@@ -6142,7 +6052,7 @@
       "schedule": "화요일(19:30)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-15",
+      "detail_fetched": "2026-12-18",
       "venue": "고양아람누리",
       "genre": "오케스트라",
       "genre_guessed": false,
@@ -6434,7 +6344,7 @@
       "schedule": "목요일(19:30)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-11",
+      "detail_fetched": "2026-12-18",
       "venue": "예술의전당",
       "genre": "실내악·독주",
       "genre_guessed": false,
@@ -6481,11 +6391,49 @@
       "schedule": "목요일(19:30)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-11",
+      "detail_fetched": "2026-12-18",
       "venue": "예술의전당",
       "genre": "실내악·독주",
       "genre_guessed": false,
       "is_new": false
+    },
+    {
+      "mt20id": "PF309185",
+      "name": "제18회 숙명 플라비올 플루트 앙상블 정기연주회",
+      "start_date": "20270122",
+      "end_date": "20270122",
+      "facility_name": "세종문화회관 (세종체임버홀)",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309185_261217_151846.png",
+      "cast": "김미숙, 배정윤, 김혜민, 강미정, 강초롱, 고태경, 공지혜 등",
+      "crew": "",
+      "story": "[PROGRAM] E. Grieg - Fantasy for Flute Ensemble 고태경, 서혜리, 장경림, 문예지, 박자연, 이강희, 이지현, 원서연 C. Debussy – Petite Suite for Flute Quintet 김은빈, 서수아, 오슬기, 한정민, 장유진 P.M. Dubois - Quartet for Flutes 강초롱, 강주희, 윤은정(Ob.), 문혜빈 J. Strauss, Jr - Die Fledermaus Overture, Op. 362 S. Mercadante - Flute Concerto in e minor * 협연 / 배정윤 G. Puccini – Madama Butterfly Fantasy for Flute Orchestra",
+      "runtime": "1시간 30분",
+      "age": "7세 이상",
+      "company": "숙명 플라비올 앙상블",
+      "price_text": "전석 20,000원",
+      "prices": [
+        {
+          "seat": "전석",
+          "amount": 20000,
+          "text": "전석 20,000원"
+        }
+      ],
+      "price_min": 20000,
+      "price_max": 20000,
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38041&menuNo=200320"
+        }
+      ],
+      "schedule": "금요일(19:30)",
+      "genre_raw": "서양음악(클래식)",
+      "state": "공연예정",
+      "detail_fetched": "2026-12-18",
+      "venue": "세종문화회관",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "is_new": true
     },
     {
       "mt20id": "PF309073",
@@ -6557,7 +6505,7 @@
       "schedule": "토요일(15:00)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-16",
+      "detail_fetched": "2026-12-18",
       "venue": "세종문화회관",
       "genre": "실내악·독주",
       "genre_guessed": false,
@@ -7162,7 +7110,7 @@
       "schedule": "토요일(17:00)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-11",
+      "detail_fetched": "2026-12-18",
       "venue": "세종문화회관",
       "genre": "실내악·독주",
       "genre_guessed": true,
@@ -7311,7 +7259,7 @@
       "schedule": "금요일(19:30)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-11",
+      "detail_fetched": "2026-12-18",
       "venue": "롯데콘서트홀",
       "genre": "실내악·독주",
       "genre_guessed": true,
@@ -7422,6 +7370,55 @@
       "genre": "오케스트라",
       "genre_guessed": false,
       "is_new": false
+    },
+    {
+      "mt20id": "PF309197",
+      "name": "박지윤 바이올린 리사이틀",
+      "start_date": "20270220",
+      "end_date": "20270220",
+      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309197_261217_162744.gif",
+      "cast": "박지윤, 일리야 라쉬코프스키",
+      "crew": "",
+      "story": "[PROGRAM] Ludwig van Beethoven Violin Sonata No. 3 in E-flat Major, Op. 12 No. 3 (17’) Violin Sonata No. 5 in F Major, Op. 24, \"Spring\" (30’) (INTERMISSION) Violin Sonata No. 9 in A Major, Op. 47 \"Kreutzer\" (36’)",
+      "runtime": "1시간 45분",
+      "age": "8세 이상",
+      "company": "MOC프로덕션(목프로덕션)",
+      "price_text": "R석 50,000원, S석 40,000원",
+      "prices": [
+        {
+          "seat": "R석",
+          "amount": 50000,
+          "text": "R석 50,000원"
+        },
+        {
+          "seat": "S석",
+          "amount": 40000,
+          "text": "S석 40,000원"
+        }
+      ],
+      "price_min": 40000,
+      "price_max": 50000,
+      "booking_links": [
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017735"
+        }
+      ],
+      "schedule": "토요일(20:00)",
+      "genre_raw": "서양음악(클래식)",
+      "state": "공연예정",
+      "detail_fetched": "2026-12-18",
+      "venue": "예술의전당",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "ticket_open": {
+        "open_at": "2026-12-16",
+        "dday": null,
+        "url": "https://www.sac.or.kr/site/main/show/show_view?SN=85254",
+        "source": "예술의전당 선예매 티켓오픈공지"
+      },
+      "is_new": true
     },
     {
       "mt20id": "PF309039",
@@ -7564,6 +7561,55 @@
       "genre": "오케스트라",
       "genre_guessed": false,
       "is_new": false
+    },
+    {
+      "mt20id": "PF309118",
+      "name": "첼리스트 심준호의 슈베르트",
+      "start_date": "20270228",
+      "end_date": "20270228",
+      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309118_261217_111928.gif",
+      "cast": "심준호, 신재민",
+      "crew": "",
+      "story": "",
+      "runtime": "2시간",
+      "age": "8세 이상",
+      "company": "(주)아템포컴퍼니(ATEMPO)",
+      "price_text": "R석 60,000원, S석 40,000원",
+      "prices": [
+        {
+          "seat": "R석",
+          "amount": 60000,
+          "text": "R석 60,000원"
+        },
+        {
+          "seat": "S석",
+          "amount": 40000,
+          "text": "S석 40,000원"
+        }
+      ],
+      "price_min": 40000,
+      "price_max": 60000,
+      "booking_links": [
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017713"
+        }
+      ],
+      "schedule": "일요일(14:00)",
+      "genre_raw": "서양음악(클래식)",
+      "state": "공연예정",
+      "detail_fetched": "2026-12-18",
+      "venue": "예술의전당",
+      "genre": "실내악·독주",
+      "genre_guessed": true,
+      "ticket_open": {
+        "open_at": "2026-12-16",
+        "dday": null,
+        "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82420",
+        "source": "예술의전당 선예매 티켓오픈공지"
+      },
+      "is_new": true
     },
     {
       "mt20id": "PF309002",
@@ -8301,6 +8347,79 @@
       "is_new": false
     },
     {
+      "mt20id": "PF309103",
+      "name": "한경아르떼필하모닉 더클래식 시리즈1: 거인의 죽음과 계승",
+      "start_date": "20270329",
+      "end_date": "20270329",
+      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309103_261217_103618.jpg",
+      "cast": "홍석원 등",
+      "crew": "",
+      "story": "[프로그램] 1부 제22회 서울국제음악콩쿠르 피아노 부문 우승자 협연 ※ 협연자는 28일 콩쿠르 최종 결과에 따라 결정되며, 협연곡은 우승자가 결선에서 연주한 작품으로 선정됩니다. - INTERMISSION – (15”) 2부 Brahms, Symphony No.1 in c minor, Op.68 브람스, 교향곡 제1번",
+      "runtime": "1시간 40분",
+      "age": "8세 이상",
+      "company": "한국경제신문",
+      "price_text": "R석 100,000원, S석 70,000원, A석 50,000원, B석 30,000원, 시야방해R 70,000원, 시야방해S 49,000원, 시야방해A 35,000원, 시야방해B 21,000원",
+      "prices": [
+        {
+          "seat": "R석",
+          "amount": 100000,
+          "text": "R석 100,000원"
+        },
+        {
+          "seat": "S석",
+          "amount": 70000,
+          "text": "S석 70,000원"
+        },
+        {
+          "seat": "A석",
+          "amount": 50000,
+          "text": "A석 50,000원"
+        },
+        {
+          "seat": "B석",
+          "amount": 30000,
+          "text": "B석 30,000원"
+        },
+        {
+          "seat": "가격",
+          "amount": 70000,
+          "text": "70,000원"
+        },
+        {
+          "seat": "가격",
+          "amount": 49000,
+          "text": "49,000원"
+        },
+        {
+          "seat": "가격",
+          "amount": 35000,
+          "text": "35,000원"
+        },
+        {
+          "seat": "가격",
+          "amount": 21000,
+          "text": "21,000원"
+        }
+      ],
+      "price_min": 21000,
+      "price_max": 100000,
+      "booking_links": [
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261297"
+        }
+      ],
+      "schedule": "월요일(19:30)",
+      "genre_raw": "서양음악(클래식)",
+      "state": "공연예정",
+      "detail_fetched": "2026-12-18",
+      "venue": "롯데콘서트홀",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "is_new": true
+    },
+    {
       "mt20id": "PF308810",
       "name": "함신익과 심포니 송 마스터즈 시리즈 Ⅲ, 쇼스타코비치와 코다이",
       "start_date": "20270522",
@@ -8362,7 +8481,7 @@
       "schedule": "토요일(19:30)",
       "genre_raw": "서양음악(클래식)",
       "state": "공연예정",
-      "detail_fetched": "2026-12-12",
+      "detail_fetched": "2026-12-18",
       "venue": "롯데콘서트홀",
       "genre": "오케스트라",
       "genre_guessed": false,
