@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:29:48",
+  "generated_at": "2026-12-19T00:19:56",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -8,29 +8,6 @@
     "seoul_phil_fallback": "https://www.seoulphil.or.kr/srvc/bbs/1/detail?dynmPstNo=1186"
   },
   "performances": [
-    {
-      "id": "예술의전당:SN77201",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (인춘아트홀)",
-      "name": "제이슨 배 피아노 리사이틀",
-      "start_date": "20261218",
-      "end_date": "20261218",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77201",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77201"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
     {
       "id": "예술의전당:SN76932",
       "venue": "예술의전당",
@@ -355,29 +332,6 @@
       "classical_verified": true
     },
     {
-      "id": "예술의전당:SN87191",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (리사이틀홀)",
-      "name": "원진경 첼로 독주회",
-      "start_date": "20270110",
-      "end_date": "20270110",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=87191",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87191"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
       "id": "예술의전당:SN82530",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
@@ -470,31 +424,26 @@
       "classical_verified": true
     },
     {
-      "id": "롯데콘서트홀:20270114:2027서울시향얍판츠베덴의베토벤영웅",
+      "id": "롯데콘서트홀:20270109:2027서울시향신년음악회",
       "venue": "롯데콘서트홀",
-      "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
-      "name": "2027 서울시향 얍 판 츠베덴의 베토벤 '영웅'",
+      "facility_name": "롯데콘서트홀",
+      "name": "2027 서울시향 신년 음악회",
       "start_date": "20270114",
-      "end_date": "20270115",
-      "specific_dates": [
-        "20270114",
-        "20270115"
-      ],
-      "time": "",
+      "end_date": "20270114",
+      "specific_dates": [],
+      "time": "19:30",
       "genre": "오케스트라",
       "genre_guessed": false,
       "source": "롯데콘서트홀",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.lotteconcerthall.com/product/performance/261259",
+      "source_type": "venue_schedule_official_organizer",
+      "source_url": "https://www.seoulphil.or.kr/",
       "booking_links": [
         {
-          "name": "롯데콘서트홀",
-          "url": "https://www.lotteconcerthall.com/product/performance/261259"
+          "name": "서울시향",
+          "url": "https://www.seoulphil.or.kr/"
         }
       ],
-      "is_kopis": false,
-      "classical_verified": true,
-      "production_type": "대관"
+      "is_kopis": false
     },
     {
       "id": "예술의전당:SN82359",
@@ -518,6 +467,28 @@
       ],
       "is_kopis": false,
       "classical_verified": true
+    },
+    {
+      "id": "롯데콘서트홀:20270114:2027서울시향얍판츠베덴의베토벤영웅",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀",
+      "name": "2027 서울시향 얍 판 츠베덴의 베토벤 '영웅' ①",
+      "start_date": "20270115",
+      "end_date": "20270115",
+      "specific_dates": [],
+      "time": "19:30",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule_official_organizer",
+      "source_url": "https://www.seoulphil.or.kr/",
+      "booking_links": [
+        {
+          "name": "서울시향",
+          "url": "https://www.seoulphil.or.kr/"
+        }
+      ],
+      "is_kopis": false
     },
     {
       "id": "예술의전당:SN80599",
@@ -583,29 +554,6 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82758"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
-      "id": "예술의전당:SN82234",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (리사이틀홀)",
-      "name": "이정화 피아노 독주회",
-      "start_date": "20270117",
-      "end_date": "20270117",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=82234",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82234"
         }
       ],
       "is_kopis": false,
@@ -1397,29 +1345,6 @@
       "classical_verified": true
     },
     {
-      "id": "예술의전당:SN82076",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "name": "[국내초연] 칼다라 오라토리오 <막달레나>",
-      "start_date": "20270216",
-      "end_date": "20270216",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=82076",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82076"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
       "id": "예술의전당:SN82515",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (IBK챔버홀)",
@@ -1558,6 +1483,28 @@
       "classical_verified": true
     },
     {
+      "id": "롯데콘서트홀:20270219:2027서울시향체임버클래식스i알반게르하르트의베토벤",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀",
+      "name": "2027 서울시향 체임버 클래식스 I: 알반 게르하르트의 베토벤",
+      "start_date": "20270219",
+      "end_date": "20270219",
+      "specific_dates": [],
+      "time": "19:30",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule_official_organizer",
+      "source_url": "https://www.seoulphil.or.kr/",
+      "booking_links": [
+        {
+          "name": "서울시향",
+          "url": "https://www.seoulphil.or.kr/"
+        }
+      ],
+      "is_kopis": false
+    },
+    {
       "id": "예술의전당:SN82231",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (리사이틀홀)",
@@ -1626,6 +1573,28 @@
       "is_kopis": false,
       "classical_verified": true,
       "production_type": "대관"
+    },
+    {
+      "id": "롯데콘서트홀:20270219:2027서울시향체임버클래식스i알반게르하르트의베토벤",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀",
+      "name": "2027 서울시향 체임버 클래식스 I: 알반 게르하르트의 베토벤",
+      "start_date": "20270220",
+      "end_date": "20270220",
+      "specific_dates": [],
+      "time": "19:30",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule_official_organizer",
+      "source_url": "https://www.seoulphil.or.kr/",
+      "booking_links": [
+        {
+          "name": "서울시향",
+          "url": "https://www.seoulphil.or.kr/"
+        }
+      ],
+      "is_kopis": false
     },
     {
       "id": "예술의전당:SN82424",
@@ -1904,29 +1873,6 @@
       "classical_verified": true
     },
     {
-      "id": "예술의전당:SN80507",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (콘서트홀)",
-      "name": "이반 피셔 & 부다페스트 페스티벌 오케스트라 (2/24)",
-      "start_date": "20270224",
-      "end_date": "20270224",
-      "specific_dates": [],
-      "time": "",
-      "genre": "오케스트라",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=80507",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80507"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
       "id": "예술의전당:SN84647",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
@@ -2152,29 +2098,6 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82228"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
-      "id": "예술의전당:SN82728",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (콘서트홀)",
-      "name": "이반 피셔 & 부다페스트 페스티벌 오케스트라 (2/27)",
-      "start_date": "20270227",
-      "end_date": "20270227",
-      "specific_dates": [],
-      "time": "",
-      "genre": "오케스트라",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=82728",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82728"
         }
       ],
       "is_kopis": false,
@@ -2483,7 +2406,7 @@
       "id": "예술의전당:SN84645",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "name": "드레스덴 체임버 퀸텟 (드레스덴 슈타츠카펠레 수석 및 현역 단원)",
+      "name": "드레스덴 체임버 앙상블 (드레스덴 슈타츠카펠레 악장 및 수석 단원)",
       "start_date": "20270304",
       "end_date": "20270304",
       "specific_dates": [],
@@ -10529,6 +10452,29 @@
       "classical_verified": true
     },
     {
+      "id": "예술의전당:SN87455",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "콘모토 앙상블 제3회 정기연주회",
+      "start_date": "20270625",
+      "end_date": "20270625",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=87455",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87455"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
       "id": "예술의전당:SN82112",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (IBK챔버홀)",
@@ -10891,6 +10837,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82316"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "예술의전당:SN87454",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "신재아 바이올린 독주회",
+      "start_date": "20270630",
+      "end_date": "20270630",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=87454",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87454"
         }
       ],
       "is_kopis": false,
@@ -17326,6 +17295,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=84694"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "예술의전당:SN87453",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "권민세 피아노 독주회 \"Solitude\"",
+      "start_date": "20271026",
+      "end_date": "20271026",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=87453",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87453"
         }
       ],
       "is_kopis": false,
