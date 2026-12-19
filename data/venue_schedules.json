@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:19:56",
+  "generated_at": "2026-12-19T23:49:50",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -8,6 +8,31 @@
     "seoul_phil_fallback": "https://www.seoulphil.or.kr/srvc/bbs/1/detail?dynmPstNo=1186"
   },
   "performances": [
+    {
+      "id": "고양아람누리:20261216:2026고양월드클래식패키지패키지",
+      "venue": "고양아람누리",
+      "facility_name": "고양아람누리",
+      "name": "2026 고양월드클래식 패키지 [패키지]",
+      "start_date": "20261216",
+      "end_date": "20261220",
+      "specific_dates": [
+        "20261216",
+        "20261220"
+      ],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "고양아람누리",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
+      "booking_links": [
+        {
+          "name": "고양아람누리",
+          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
+        }
+      ],
+      "is_kopis": false
+    },
     {
       "id": "예술의전당:SN76932",
       "venue": "예술의전당",
@@ -148,6 +173,28 @@
       "classical_verified": true
     },
     {
+      "id": "고양아람누리:20261224:이탈리아음악협회28회2026년정기음악회",
+      "venue": "고양아람누리",
+      "facility_name": "고양아람누리",
+      "name": "이탈리아음악협회-2.8회 2026년 정기음악회",
+      "start_date": "20261224",
+      "end_date": "20261224",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "고양아람누리",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
+      "booking_links": [
+        {
+          "name": "고양아람누리",
+          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
+        }
+      ],
+      "is_kopis": false
+    },
+    {
       "id": "예술의전당:SN77198",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
@@ -238,6 +285,28 @@
       ],
       "is_kopis": false,
       "classical_verified": true
+    },
+    {
+      "id": "고양아람누리:20261229:제23회신일중학교mnemosynewindorchestra정기연주회",
+      "venue": "고양아람누리",
+      "facility_name": "고양아람누리",
+      "name": "제23회 신일중학교 Mnemosyne Wind Orchestra 정기연주회",
+      "start_date": "20261229",
+      "end_date": "20261229",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "고양아람누리",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
+      "booking_links": [
+        {
+          "name": "고양아람누리",
+          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
+        }
+      ],
+      "is_kopis": false
     },
     {
       "id": "예술의전당:SN77512",
@@ -818,7 +887,7 @@
       "id": "예술의전당:SN82522",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "name": "더 싱어즈 제 10회 정기연주회",
+      "name": "더 싱어즈 제10회 정기연주회",
       "start_date": "20270123",
       "end_date": "20270123",
       "specific_dates": [],
@@ -1205,6 +1274,28 @@
       ],
       "is_kopis": false,
       "classical_verified": true
+    },
+    {
+      "id": "고양아람누리:20270214:지브리ost콘서트디오케스트라",
+      "venue": "고양아람누리",
+      "facility_name": "고양아람누리",
+      "name": "지브리 OST 콘서트 : 디 오케스트라",
+      "start_date": "20270214",
+      "end_date": "20270214",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "고양아람누리",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
+      "booking_links": [
+        {
+          "name": "고양아람누리",
+          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
+        }
+      ],
+      "is_kopis": false
     },
     {
       "id": "예술의전당:SN87286",
@@ -8233,6 +8324,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=84505"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "예술의전당:SN87488",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "파베아 트리오 리사이틀 II",
+      "start_date": "20270525",
+      "end_date": "20270525",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=87488",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87488"
         }
       ],
       "is_kopis": false,

@@ -435,18 +435,6 @@
     },
     {
       "venue": "예술의전당",
-      "title": "베토벤 오디세이 IV : 합창",
-      "open_at": "2026-12-23",
-      "posted_at": null,
-      "dday": null,
-      "hall": "콘서트홀",
-      "state": "예정",
-      "price_info": "R석 120,000원 / S석 100,000원 / A석 70,000원 / B석 50,000원",
-      "url": "https://www.sac.or.kr/site/main/show/show_view?SN=84732",
-      "source": "예술의전당 선예매 티켓오픈공지"
-    },
-    {
-      "venue": "예술의전당",
       "title": "발렌타인데이 무비 OST 콘서트 with 첼로댁",
       "open_at": "2026-12-23",
       "posted_at": null,
@@ -455,6 +443,18 @@
       "state": "예정",
       "price_info": "R석 70,000원 / S석 60,000원 / A석 50,000원",
       "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82232",
+      "source": "예술의전당 선예매 티켓오픈공지"
+    },
+    {
+      "venue": "예술의전당",
+      "title": "베토벤 오디세이 IV : 합창",
+      "open_at": "2026-12-23",
+      "posted_at": null,
+      "dday": null,
+      "hall": "콘서트홀",
+      "state": "예정",
+      "price_info": "R석 120,000원 / S석 100,000원 / A석 70,000원 / B석 50,000원",
+      "url": "https://www.sac.or.kr/site/main/show/show_view?SN=84732",
       "source": "예술의전당 선예매 티켓오픈공지"
     },
     {
@@ -483,18 +483,6 @@
     },
     {
       "venue": "예술의전당",
-      "title": "이반 피셔 & 부다페스트 페스티벌 오케스트라 (2/24)",
-      "open_at": "2026-12-17",
-      "posted_at": null,
-      "dday": null,
-      "hall": "콘서트홀",
-      "state": "예매",
-      "price_info": "R석 300,000원 / S석 240,000원 / A석 190,000원 / B석 130,000원 / C석 70,000원",
-      "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80507",
-      "source": "예술의전당 선예매 티켓오픈공지"
-    },
-    {
-      "venue": "예술의전당",
       "title": "이반 피셔 & 부다페스트 페스티벌 오케스트라 (2/27)",
       "open_at": "2026-12-17",
       "posted_at": null,
@@ -503,6 +491,18 @@
       "state": "예매",
       "price_info": "R석 300,000원 / S석 240,000원 / A석 190,000원 / B석 130,000원 / C석 70,000원",
       "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82728",
+      "source": "예술의전당 선예매 티켓오픈공지"
+    },
+    {
+      "venue": "예술의전당",
+      "title": "이반 피셔 & 부다페스트 페스티벌 오케스트라 (2/24)",
+      "open_at": "2026-12-17",
+      "posted_at": null,
+      "dday": null,
+      "hall": "콘서트홀",
+      "state": "예매",
+      "price_info": "R석 300,000원 / S석 240,000원 / A석 190,000원 / B석 130,000원 / C석 70,000원",
+      "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80507",
       "source": "예술의전당 선예매 티켓오픈공지"
     }
   ],
@@ -4607,7 +4607,7 @@
       "venue": "예술의전당",
       "genre": "실내악·독주",
       "genre_guessed": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "mt20id": "PF307020",
@@ -5469,7 +5469,7 @@
       "venue": "예술의전당",
       "genre": "실내악·독주",
       "genre_guessed": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "mt20id": "PF308524",
@@ -7263,7 +7263,7 @@
       "venue": "예술의전당",
       "genre": "실내악·독주",
       "genre_guessed": true,
-      "is_new": true
+      "is_new": false
     },
     {
       "mt20id": "PF309003",
@@ -7422,7 +7422,7 @@
       "venue": "예술의전당",
       "genre": "오케스트라",
       "genre_guessed": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "mt20id": "PF309039",
@@ -7503,7 +7503,7 @@
       "ticket_open": {
         "open_at": "2026-12-17",
         "dday": null,
-        "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80507",
+        "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82728",
         "source": "예술의전당 선예매 티켓오픈공지"
       },
       "is_new": false
@@ -7564,7 +7564,7 @@
       "venue": "예술의전당",
       "genre": "오케스트라",
       "genre_guessed": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "mt20id": "PF307469",
