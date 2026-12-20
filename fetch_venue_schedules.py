@@ -540,25 +540,31 @@ def add_seoul_phil_lotte(items, lo, hi):
 
     lines = text_lines(raw)
     found = 0
+    title_keys = ("서울시향", "말러", "레퀴엠", "교향곡", "프로코피예프")
+
+    def is_title(s):
+        return any(k in s for k in title_keys) and "롯데콘서트홀" not in s
 
     for i, line in enumerate(lines):
         if "롯데콘서트홀" not in line:
             continue
 
-        block = " ".join(lines[max(0, i - 8):min(len(lines), i + 4)])
-        dates = normalize_date_line(block)
-        valid = [d for d in dates if lo <= d <= hi]
-        if not valid:
+        # 이 공연장 줄에서 가장 가까운 위쪽 제목을 이 공연의 제목으로 본다.
+        tj = next((j for j in range(i - 1, max(-1, i - 9), -1) if is_title(clean(lines[j]))), None)
+        if tj is None:
             continue
+        title = clean(lines[tj])
 
-        # title is usually a heading within a few lines before the date.
-        title = ""
-        for j in range(max(0, i - 8), i + 1):
-            s = clean(lines[j])
-            if any(k in s for k in ("서울시향", "말러", "레퀴엠", "교향곡", "프로코피예프")):
-                title = s
+        # 날짜·시간은 "이 공연의 제목 ~ 공연장 줄(+바로 아래 1줄)" 사이에서만 읽는다.
+        # 예전에는 앞뒤 여러 줄을 한꺼번에 읽어서 다음 공연의 날짜가 섞여 들어갔다.
+        end = min(len(lines), i + 2)
+        for k in range(i + 1, end):
+            if is_title(clean(lines[k])):
+                end = k
                 break
-        if not title:
+        block = " ".join(lines[tj:end])
+        valid = [d for d in normalize_date_line(block) if lo <= d <= hi]
+        if not valid:
             continue
 
         item = make_item(
@@ -601,7 +607,7 @@ def add_seoul_phil_lotte(items, lo, hi):
             items[item["id"]] = item
 
     print(f"[서울시향 보완] 롯데콘서트홀 {found}건 + 공식 11/26·11/27 보장")
-    return items
+    return found
 
 
 def repair_known_schedule_errors(items):
@@ -855,14 +861,21 @@ def main():
         merged[(p["venue"], p["start_date"], norm_title(p["name"]))] = p
 
     # 롯데 공식 연간 일정을 못 받았을 때만 서울시향 공식 일정으로 보완한다.
+    seoul_phil_found = 0
     if not lotte:
-        add_seoul_phil_lotte(merged, lo, hi)
+        seoul_phil_found = add_seoul_phil_lotte(merged, lo, hi)
 
     # If a venue's primary page failed, retain its previous records.
+    # 서울시향 일정을 새로 읽었다면 예전에 저장된 서울시향 일정은 버린다
+    # (예전 버전이 날짜를 잘못 붙여 저장한 항목이 계속 남지 않도록).
     if not lotte_ok:
         for p in previous:
-            if p.get("venue") == "롯데콘서트홀":
-                merged[(p["venue"], p["start_date"], norm_title(p["name"]))] = p
+            if p.get("venue") != "롯데콘서트홀":
+                continue
+            if seoul_phil_found and p.get("source_type") == ORGANIZER_TYPE:
+                continue
+            key = (p["venue"], p["start_date"], norm_title(p["name"]))
+            merged.setdefault(key, p)
     if not sac_ok:
         for p in previous:
             if p.get("venue") == "예술의전당":
