@@ -521,8 +521,11 @@
       "facility_name": "롯데콘서트홀",
       "name": "2027 서울시향 얍 판 츠베덴의 베토벤 '영웅' ①",
       "start_date": "20270114",
-      "end_date": "20270114",
-      "specific_dates": [],
+      "end_date": "20270115",
+      "specific_dates": [
+        "20270114",
+        "20270115"
+      ],
       "time": "19:30",
       "genre": "오케스트라",
       "genre_guessed": false,

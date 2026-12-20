@@ -526,6 +526,44 @@ def collect_sac(lo, hi):
     return list(items.values()), ok == calls
 
 
+def seoul_phil_dates(text):
+    """
+    서울시향 일정의 날짜 읽기. '2027.01.14(목) ~ 01.15(금)', '2027.1.14 / 1.15',
+    '2027년 1월 14일·15일'처럼 연도를 생략한 이어지는 회차도 함께 읽는다.
+    """
+    out = set(normalize_date_line(text))
+    full = re.compile(r"(20\d{2})[.\-/년]\s*(\d{1,2})[.\-/월]\s*(\d{1,2})일?(?:\s*\([^)]*\))?")
+    tail = re.compile(
+        r"\s*(~|-|–|,|/|·|및|&)\s*(?:(?:20\d{2})[.\-/년]\s*)?(?:(\d{1,2})[.\-/월]\s*)?(\d{1,2})일?(?:\s*\([^)]*\))?"
+    )
+    for m in full.finditer(text or ""):
+        y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        pos = m.end()
+        while True:
+            t = tail.match(text, pos)
+            if not t:
+                break
+            sep, mo2, d2 = t.group(1), t.group(2), int(t.group(3))
+            mo2 = int(mo2) if mo2 else mo
+            try:
+                a = date(y, mo, d)
+                b = date(y + (1 if mo2 < mo else 0), mo2, d2)
+            except ValueError:
+                break
+            if not (0 <= (b - a).days <= 31):
+                break
+            if sep in ("~", "-", "–"):
+                x = a
+                while x <= b:
+                    out.add(x.strftime("%Y%m%d"))
+                    x += timedelta(days=1)
+            else:
+                out.add(b.strftime("%Y%m%d"))
+            y, mo, d = b.year, b.month, b.day
+            pos = t.end()
+    return sorted(out)
+
+
 def add_seoul_phil_lotte(items, lo, hi):
     """
     서울시향 공식 사이트를 보조 소스로 사용한다.
@@ -563,7 +601,7 @@ def add_seoul_phil_lotte(items, lo, hi):
                 end = k
                 break
         block = " ".join(lines[tj:end])
-        valid = [d for d in normalize_date_line(block) if lo <= d <= hi]
+        valid = [d for d in seoul_phil_dates(block) if lo <= d <= hi]
         if not valid:
             continue
 
