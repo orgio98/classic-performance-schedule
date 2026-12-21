@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:49:50",
+  "generated_at": "2026-12-21T00:25:49",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -8,100 +8,6 @@
     "seoul_phil_fallback": "https://www.seoulphil.or.kr/srvc/bbs/1/detail?dynmPstNo=1186"
   },
   "performances": [
-    {
-      "id": "고양아람누리:20261216:2026고양월드클래식패키지패키지",
-      "venue": "고양아람누리",
-      "facility_name": "고양아람누리",
-      "name": "2026 고양월드클래식 패키지 [패키지]",
-      "start_date": "20261216",
-      "end_date": "20261220",
-      "specific_dates": [
-        "20261216",
-        "20261220"
-      ],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "고양아람누리",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
-      "booking_links": [
-        {
-          "name": "고양아람누리",
-          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
-        }
-      ],
-      "is_kopis": false
-    },
-    {
-      "id": "예술의전당:SN76932",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "name": "10회 인춘음악회",
-      "start_date": "20261219",
-      "end_date": "20261219",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=76932",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=76932"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
-      "id": "예술의전당:SN80992",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (인춘아트홀)",
-      "name": "현앙상블 제1회 정기연주회",
-      "start_date": "20261219",
-      "end_date": "20261219",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=80992",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80992"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
-      "id": "예술의전당:SN77595",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (인춘아트홀)",
-      "name": "심근수 피아노 독주회",
-      "start_date": "20261220",
-      "end_date": "20261220",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77595",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77595"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
     {
       "id": "롯데콘서트홀:20261221:소아암환우돕기ksc신인아티스트콘서트",
       "venue": "롯데콘서트홀",
@@ -171,28 +77,6 @@
       ],
       "is_kopis": false,
       "classical_verified": true
-    },
-    {
-      "id": "고양아람누리:20261224:이탈리아음악협회28회2026년정기음악회",
-      "venue": "고양아람누리",
-      "facility_name": "고양아람누리",
-      "name": "이탈리아음악협회-2.8회 2026년 정기음악회",
-      "start_date": "20261224",
-      "end_date": "20261224",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "고양아람누리",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
-      "booking_links": [
-        {
-          "name": "고양아람누리",
-          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
-        }
-      ],
-      "is_kopis": false
     },
     {
       "id": "예술의전당:SN77198",
@@ -285,28 +169,6 @@
       ],
       "is_kopis": false,
       "classical_verified": true
-    },
-    {
-      "id": "고양아람누리:20261229:제23회신일중학교mnemosynewindorchestra정기연주회",
-      "venue": "고양아람누리",
-      "facility_name": "고양아람누리",
-      "name": "제23회 신일중학교 Mnemosyne Wind Orchestra 정기연주회",
-      "start_date": "20261229",
-      "end_date": "20261229",
-      "specific_dates": [],
-      "time": "",
-      "genre": "오케스트라",
-      "genre_guessed": false,
-      "source": "고양아람누리",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
-      "booking_links": [
-        {
-          "name": "고양아람누리",
-          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
-        }
-      ],
-      "is_kopis": false
     },
     {
       "id": "예술의전당:SN77512",
@@ -493,6 +355,28 @@
       "classical_verified": true
     },
     {
+      "id": "롯데콘서트홀:20270114:2027서울시향얍판츠베덴의베토벤영웅",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀",
+      "name": "2027 서울시향 얍 판 츠베덴의 베토벤 '영웅' ①",
+      "start_date": "20270114",
+      "end_date": "20270114",
+      "specific_dates": [],
+      "time": "19:30",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule_official_organizer",
+      "source_url": "https://www.seoulphil.or.kr/",
+      "booking_links": [
+        {
+          "name": "서울시향",
+          "url": "https://www.seoulphil.or.kr/"
+        }
+      ],
+      "is_kopis": false
+    },
+    {
       "id": "예술의전당:SN82359",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
@@ -516,16 +400,13 @@
       "classical_verified": true
     },
     {
-      "id": "롯데콘서트홀:20270114:2027서울시향얍판츠베덴의베토벤영웅",
+      "id": "롯데콘서트홀:20270115:2027서울시향얍판츠베덴의베토벤영웅",
       "venue": "롯데콘서트홀",
       "facility_name": "롯데콘서트홀",
-      "name": "2027 서울시향 얍 판 츠베덴의 베토벤 '영웅' ①",
-      "start_date": "20270114",
+      "name": "2027 서울시향 얍 판 츠베덴의 베토벤 '영웅' ②",
+      "start_date": "20270115",
       "end_date": "20270115",
-      "specific_dates": [
-        "20270114",
-        "20270115"
-      ],
+      "specific_dates": [],
       "time": "19:30",
       "genre": "오케스트라",
       "genre_guessed": false,
@@ -1257,28 +1138,6 @@
       "classical_verified": true
     },
     {
-      "id": "고양아람누리:20270214:지브리ost콘서트디오케스트라",
-      "venue": "고양아람누리",
-      "facility_name": "고양아람누리",
-      "name": "지브리 OST 콘서트 : 디 오케스트라",
-      "start_date": "20270214",
-      "end_date": "20270214",
-      "specific_dates": [],
-      "time": "",
-      "genre": "오케스트라",
-      "genre_guessed": false,
-      "source": "고양아람누리",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.artgy.or.kr/PF/PF0201L.aspx",
-      "booking_links": [
-        {
-          "name": "고양아람누리",
-          "url": "https://www.artgy.or.kr/PF/PF0201L.aspx"
-        }
-      ],
-      "is_kopis": false
-    },
-    {
       "id": "예술의전당:SN87286",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (콘서트홀)",
@@ -1553,28 +1412,6 @@
       ],
       "is_kopis": false,
       "classical_verified": true
-    },
-    {
-      "id": "롯데콘서트홀:20270219:2027서울시향체임버클래식스i알반게르하르트의베토벤",
-      "venue": "롯데콘서트홀",
-      "facility_name": "롯데콘서트홀",
-      "name": "2027 서울시향 체임버 클래식스 I: 알반 게르하르트의 베토벤",
-      "start_date": "20270219",
-      "end_date": "20270219",
-      "specific_dates": [],
-      "time": "19:30",
-      "genre": "오케스트라",
-      "genre_guessed": false,
-      "source": "롯데콘서트홀",
-      "source_type": "venue_schedule_official_organizer",
-      "source_url": "https://www.seoulphil.or.kr/",
-      "booking_links": [
-        {
-          "name": "서울시향",
-          "url": "https://www.seoulphil.or.kr/"
-        }
-      ],
-      "is_kopis": false
     },
     {
       "id": "예술의전당:SN82231",
