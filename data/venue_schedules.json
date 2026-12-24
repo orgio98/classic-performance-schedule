@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:29:18",
+  "generated_at": "2026-12-24T01:26:07",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -31,29 +31,6 @@
       "is_kopis": false,
       "classical_verified": true,
       "production_type": "대관"
-    },
-    {
-      "id": "예술의전당:SN78412",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (인춘아트홀)",
-      "name": "케이 김경은 피아노 리사이틀 <베토벤 피아노 소나타 전곡 시리즈 V：The Path to Silence>",
-      "start_date": "20261223",
-      "end_date": "20261223",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=78412",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=78412"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
     },
     {
       "id": "예술의전당:SN77198",
@@ -564,6 +541,28 @@
       "production_type": "대관"
     },
     {
+      "id": "롯데콘서트홀:20270115:2027서울시향얍판츠베덴의베토벤영웅",
+      "venue": "롯데콘서트홀",
+      "facility_name": "롯데콘서트홀",
+      "name": "2027 서울시향 얍 판 츠베덴의 베토벤 '영웅' ②",
+      "start_date": "20270122",
+      "end_date": "20270122",
+      "specific_dates": [],
+      "time": "19:30",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "롯데콘서트홀",
+      "source_type": "venue_schedule_official_organizer",
+      "source_url": "https://www.seoulphil.or.kr/",
+      "booking_links": [
+        {
+          "name": "서울시향",
+          "url": "https://www.seoulphil.or.kr/"
+        }
+      ],
+      "is_kopis": false
+    },
+    {
       "id": "예술의전당:SN82524",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (IBK챔버홀)",
@@ -673,29 +672,6 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=85257"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
-      "id": "예술의전당:SN82077",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (리사이틀홀)",
-      "name": "피아노 듀오 소노 리사이틀 두 번째 이야기 \"Lebensstürme - 삶의 격정\"",
-      "start_date": "20270123",
-      "end_date": "20270123",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=82077",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82077"
         }
       ],
       "is_kopis": false,
@@ -1018,29 +994,6 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80510"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
-      "id": "예술의전당:SN87286",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (콘서트홀)",
-      "name": "낭만주의 거장 <말러(부활) & 라흐마니노프>",
-      "start_date": "20270214",
-      "end_date": "20270214",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=87286",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87286"
         }
       ],
       "is_kopis": false,
@@ -1739,29 +1692,6 @@
       "classical_verified": true
     },
     {
-      "id": "예술의전당:SN82311",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "name": "선율 피아노 리사이틀",
-      "start_date": "20270226",
-      "end_date": "20270226",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=82311",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82311"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
       "id": "예술의전당:SN82510",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (리사이틀홀)",
@@ -2367,7 +2297,7 @@
       "id": "예술의전당:SN82073",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (리사이틀홀)",
-      "name": "이하영 귀국 클래식기타 독주회",
+      "name": "이하영 클래식기타 독주회",
       "start_date": "20270306",
       "end_date": "20270306",
       "specific_dates": [],
@@ -3727,7 +3657,7 @@
       "id": "예술의전당:SN82066",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (리사이틀홀)",
-      "name": "강혜리 귀국 피아노 독주회 - `Wolfgang Amadeus Mozart : Young Genius and Contrapuntal Master`",
+      "name": "강혜리 귀국 피아노 독주회",
       "start_date": "20270327",
       "end_date": "20270327",
       "specific_dates": [],
@@ -9118,6 +9048,29 @@
       "classical_verified": true
     },
     {
+      "id": "예술의전당:SN87465",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (콘서트홀)",
+      "name": "베르디 <레퀴엠>",
+      "start_date": "20270606",
+      "end_date": "20270606",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=87465",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87465"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
       "id": "예술의전당:SN82589",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (리사이틀홀)",
@@ -9526,6 +9479,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80497"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "예술의전당:SN87464",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "박성직 귀국 더블베이스 독주회",
+      "start_date": "20270613",
+      "end_date": "20270613",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=87464",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87464"
         }
       ],
       "is_kopis": false,
@@ -12133,6 +12109,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=85041"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "예술의전당:SN87463",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "박지현 피아노 독주회",
+      "start_date": "20270716",
+      "end_date": "20270716",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=87463",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87463"
         }
       ],
       "is_kopis": false,
@@ -18661,6 +18660,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=85157"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "예술의전당:SN87462",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (콘서트홀)",
+      "name": "제38회 이건음악회",
+      "start_date": "20271114",
+      "end_date": "20271114",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=87462",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87462"
         }
       ],
       "is_kopis": false,
