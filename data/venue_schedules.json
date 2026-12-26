@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:20:01",
+  "generated_at": "2026-12-26T01:08:04",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -31,29 +31,6 @@
       "is_kopis": false,
       "classical_verified": true,
       "production_type": "대관"
-    },
-    {
-      "id": "예술의전당:SN77694",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (인춘아트홀)",
-      "name": "2026 크리스마스 음악회",
-      "start_date": "20261225",
-      "end_date": "20261225",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77694",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77694"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
     },
     {
       "id": "예술의전당:SN77854",
@@ -1017,29 +994,6 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82753"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
-      "id": "예술의전당:SN82232",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (IBK챔버홀)",
-      "name": "발렌타인데이 무비 OST 콘서트 with 첼로댁",
-      "start_date": "20270214",
-      "end_date": "20270214",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=82232",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82232"
         }
       ],
       "is_kopis": false,
@@ -2955,29 +2909,6 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87167"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
-      "id": "예술의전당:SN82721",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (콘서트홀)",
-      "name": "베토벤 오디세이 I : 시작",
-      "start_date": "20270317",
-      "end_date": "20270317",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=82721",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82721"
         }
       ],
       "is_kopis": false,
@@ -6740,29 +6671,6 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82474"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
-    },
-    {
-      "id": "예술의전당:SN82694",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (콘서트홀)",
-      "name": "베토벤 오디세이 II : 운명",
-      "start_date": "20270508",
-      "end_date": "20270508",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=82694",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82694"
         }
       ],
       "is_kopis": false,
@@ -21335,6 +21243,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87442"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "예술의전당:SN87421",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (콘서트홀)",
+      "name": "필하모닉 앙상블 빈 신년음악회 - 빈필하모닉 13인의 현역 단원 with 소프라노 박혜상",
+      "start_date": "20280130",
+      "end_date": "20280130",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=87421",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87421"
         }
       ],
       "is_kopis": false,
