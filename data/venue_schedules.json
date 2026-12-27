@@ -1,9 +1,10 @@
 {
-  "generated_at": "2026-12-27T00:36:49",
+  "generated_at": "2026-12-27T01:37:32",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
     "sac": "https://www.sac.or.kr/site/main/program/schedule_year",
+    "sejong": "https://www.sejongpac.or.kr/portal/performance/performance/performList.do?menuNo=200004",
     "goyang": "https://www.artgy.or.kr/PF/PF0201L.aspx",
     "seoul_phil_fallback": "https://www.seoulphil.or.kr/srvc/bbs/1/detail?dynmPstNo=1186"
   },
