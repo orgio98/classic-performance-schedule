@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:08:04",
+  "generated_at": "2026-12-27T00:36:49",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -31,29 +31,6 @@
       "is_kopis": false,
       "classical_verified": true,
       "production_type": "대관"
-    },
-    {
-      "id": "예술의전당:SN77854",
-      "venue": "예술의전당",
-      "facility_name": "예술의전당 [서울] (인춘아트홀)",
-      "name": "제40회 피아노모 정기연주회",
-      "start_date": "20261226",
-      "end_date": "20261226",
-      "specific_dates": [],
-      "time": "",
-      "genre": "실내악·독주",
-      "genre_guessed": false,
-      "source": "예술의전당",
-      "source_type": "venue_schedule",
-      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=77854",
-      "booking_links": [
-        {
-          "name": "예술의전당",
-          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77854"
-        }
-      ],
-      "is_kopis": false,
-      "classical_verified": true
     },
     {
       "id": "예술의전당:SN80255",
@@ -19310,6 +19287,29 @@
       "classical_verified": true
     },
     {
+      "id": "예술의전당:SN87511",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "이준화 첼로 독주회",
+      "start_date": "20271124",
+      "end_date": "20271124",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=87511",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87511"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
       "id": "롯데콘서트홀:20271125:함신익과심포니송마스터즈시리즈vii브람스페스티벌",
       "venue": "롯데콘서트홀",
       "facility_name": "롯데콘서트홀 (롯데콘서트홀)",
@@ -21197,6 +21197,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=84595"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "예술의전당:SN87510",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (인춘아트홀)",
+      "name": "일라이나이 피아노 트리오 제4회 정기연주회",
+      "start_date": "20271231",
+      "end_date": "20271231",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=87510",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=87510"
         }
       ],
       "is_kopis": false,
