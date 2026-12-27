@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:37:32",
+  "generated_at": "2026-12-27T02:10:21",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -149,6 +149,29 @@
       "classical_verified": true
     },
     {
+      "id": "세종문화회관:38045",
+      "venue": "세종문화회관",
+      "facility_name": "세종문화회관 (세종체임버홀)",
+      "name": "김지은 귀국 첼로 독주회",
+      "start_date": "20270107",
+      "end_date": "20270107",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "세종문화회관",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38045&menuNo=200004",
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38045&menuNo=200004"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
       "id": "예술의전당:SN82530",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
@@ -166,6 +189,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82530"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "세종문화회관:38073",
+      "venue": "세종문화회관",
+      "facility_name": "세종문화회관 (세종체임버홀)",
+      "name": "피아니스트 방지윤의 음악노트 시리즈 I",
+      "start_date": "20270112",
+      "end_date": "20270112",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "세종문화회관",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38073&menuNo=200004",
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38073&menuNo=200004"
         }
       ],
       "is_kopis": false,
@@ -218,6 +264,29 @@
       "classical_verified": true
     },
     {
+      "id": "세종문화회관:38048",
+      "venue": "세종문화회관",
+      "facility_name": "세종문화회관 (세종체임버홀)",
+      "name": "테너 최슬기 귀국독창회",
+      "start_date": "20270114",
+      "end_date": "20270114",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "세종문화회관",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38048&menuNo=200004",
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38048&menuNo=200004"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
       "id": "예술의전당:SN82359",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
@@ -258,6 +327,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80599"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "세종문화회관:38080",
+      "venue": "세종문화회관",
+      "facility_name": "세종문화회관 (세종체임버홀)",
+      "name": "서울아르스플루트앙상블 제 10회 정기연주회",
+      "start_date": "20270116",
+      "end_date": "20270116",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "세종문화회관",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38080&menuNo=200004",
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38080&menuNo=200004"
         }
       ],
       "is_kopis": false,
@@ -605,6 +697,98 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=85051"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "세종문화회관:37945",
+      "venue": "세종문화회관",
+      "facility_name": "세종문화회관 (세종체임버홀)",
+      "name": "이승연 피아노 독주회",
+      "start_date": "20270125",
+      "end_date": "20270125",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "세종문화회관",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37945&menuNo=200004",
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37945&menuNo=200004"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "세종문화회관:38054",
+      "venue": "세종문화회관",
+      "facility_name": "세종문화회관 (세종체임버홀)",
+      "name": "제11회 한국플루트학회 신인음악회",
+      "start_date": "20270203",
+      "end_date": "20270203",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "세종문화회관",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38054&menuNo=200004",
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38054&menuNo=200004"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "세종문화회관:37946",
+      "venue": "세종문화회관",
+      "facility_name": "세종문화회관 (세종체임버홀)",
+      "name": "제5회 앙상블 무지카 펠리체 정기연주회",
+      "start_date": "20270208",
+      "end_date": "20270208",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "세종문화회관",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37946&menuNo=200004",
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37946&menuNo=200004"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "세종문화회관:38067",
+      "venue": "세종문화회관",
+      "facility_name": "세종문화회관 (세종체임버홀)",
+      "name": "뮤제스트 앙상블 제5회 정기연주회 “운명과 도약”",
+      "start_date": "20270209",
+      "end_date": "20270209",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "세종문화회관",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38067&menuNo=200004",
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38067&menuNo=200004"
         }
       ],
       "is_kopis": false,
@@ -1157,6 +1341,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82175"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "세종문화회관:37765",
+      "venue": "세종문화회관",
+      "facility_name": "세종문화회관 (세종체임버홀)",
+      "name": "2027 서울시향 체임버 클래식스 I: 알반 게르하르트의 베토벤",
+      "start_date": "20270219",
+      "end_date": "20270219",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "세종문화회관",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37765&menuNo=200004",
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37765&menuNo=200004"
         }
       ],
       "is_kopis": false,
@@ -4788,6 +4995,29 @@
       "classical_verified": true
     },
     {
+      "id": "세종문화회관:38034",
+      "venue": "세종문화회관",
+      "facility_name": "세종문화회관 (세종대극장)",
+      "name": "2027 누구나 클래식 with 서울시립교향악단",
+      "start_date": "20270413",
+      "end_date": "20270413",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "세종문화회관",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38034&menuNo=200004",
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38034&menuNo=200004"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
       "id": "예술의전당:SN82490",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (리사이틀홀)",
@@ -6443,6 +6673,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82053"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "세종문화회관:38035",
+      "venue": "세종문화회관",
+      "facility_name": "세종문화회관 (세종대극장)",
+      "name": "2027 누구나 클래식 with KBS교향악단",
+      "start_date": "20270506",
+      "end_date": "20270506",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "세종문화회관",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38035&menuNo=200004",
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38035&menuNo=200004"
         }
       ],
       "is_kopis": false,
@@ -13528,6 +13781,29 @@
       "production_type": "대관"
     },
     {
+      "id": "세종문화회관:38036",
+      "venue": "세종문화회관",
+      "facility_name": "세종문화회관 (세종대극장)",
+      "name": "2027 누구나 클래식 with 수원시립교향악단",
+      "start_date": "20270824",
+      "end_date": "20270825",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "세종문화회관",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38036&menuNo=200004",
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38036&menuNo=200004"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
       "id": "예술의전당:SN85215",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (리사이틀홀)",
@@ -14814,6 +15090,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=85181"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "세종문화회관:38037",
+      "venue": "세종문화회관",
+      "facility_name": "세종문화회관 (세종대극장)",
+      "name": "2027 누구나 클래식 with 부천필하모닉오케스트라",
+      "start_date": "20270921",
+      "end_date": "20270921",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "세종문화회관",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38037&menuNo=200004",
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38037&menuNo=200004"
         }
       ],
       "is_kopis": false,
@@ -16707,6 +17006,29 @@
       "classical_verified": true
     },
     {
+      "id": "세종문화회관:37767",
+      "venue": "세종문화회관",
+      "facility_name": "세종문화회관 (세종체임버홀)",
+      "name": "2027 서울시향 체임버 클래식스 V: 크리스티나 고메스 고도이의 베토벤",
+      "start_date": "20271016",
+      "end_date": "20271016",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "세종문화회관",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37767&menuNo=200004",
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37767&menuNo=200004"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
       "id": "예술의전당:SN85168",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (리사이틀홀)",
@@ -16862,6 +17184,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=85002"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "세종문화회관:38038",
+      "venue": "세종문화회관",
+      "facility_name": "세종문화회관 (세종대극장)",
+      "name": "2027 누구나 클래식 with 강릉시립교향악단",
+      "start_date": "20271019",
+      "end_date": "20271019",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "세종문화회관",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38038&menuNo=200004",
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38038&menuNo=200004"
         }
       ],
       "is_kopis": false,
@@ -18737,6 +19082,29 @@
       "classical_verified": true
     },
     {
+      "id": "세종문화회관:38039",
+      "venue": "세종문화회관",
+      "facility_name": "세종문화회관 (세종대극장)",
+      "name": "2027 누구나 클래식 with 대전시립교향악단",
+      "start_date": "20271116",
+      "end_date": "20271116",
+      "specific_dates": [],
+      "time": "",
+      "genre": "실내악·독주",
+      "genre_guessed": false,
+      "source": "세종문화회관",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38039&menuNo=200004",
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38039&menuNo=200004"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
       "id": "예술의전당:SN85156",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (인춘아트홀)",
@@ -19953,6 +20321,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=80532"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "세종문화회관:38040",
+      "venue": "세종문화회관",
+      "facility_name": "세종문화회관 (세종대극장)",
+      "name": "2027 누구나 클래식 with 전남광주시립교향악단",
+      "start_date": "20271207",
+      "end_date": "20271207",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "세종문화회관",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38040&menuNo=200004",
+      "booking_links": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38040&menuNo=200004"
         }
       ],
       "is_kopis": false,
