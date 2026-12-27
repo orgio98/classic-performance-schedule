@@ -473,28 +473,6 @@
       "production_type": "대관"
     },
     {
-      "id": "롯데콘서트홀:20270115:2027서울시향얍판츠베덴의베토벤영웅",
-      "venue": "롯데콘서트홀",
-      "facility_name": "롯데콘서트홀",
-      "name": "2027 서울시향 얍 판 츠베덴의 베토벤 '영웅' ②",
-      "start_date": "20270122",
-      "end_date": "20270122",
-      "specific_dates": [],
-      "time": "19:30",
-      "genre": "오케스트라",
-      "genre_guessed": false,
-      "source": "롯데콘서트홀",
-      "source_type": "venue_schedule_official_organizer",
-      "source_url": "https://www.seoulphil.or.kr/",
-      "booking_links": [
-        {
-          "name": "서울시향",
-          "url": "https://www.seoulphil.or.kr/"
-        }
-      ],
-      "is_kopis": false
-    },
-    {
       "id": "예술의전당:SN82524",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (IBK챔버홀)",

@@ -976,7 +976,10 @@ def main():
     previous = load_previous()
     merged = {}
 
-    lotte, lotte_ok = collect_lotte_year(lo, hi)
+    # 롯데콘서트홀은 2026년 12월부터 자동 접속 차단(Imperva 봇 차단)을 걸었다.
+    # 차단을 우회하지 않고 공식 일정 수집을 멈춘다. 롯데 공연은 KOPIS와 서울시향 보완으로 받는다.
+    lotte, lotte_ok = [], False
+    print("[롯데콘서트홀] 사이트 봇 차단으로 공식 일정 수집 중단 (KOPIS와 이전 수집분 사용)")
     sac, sac_ok = collect_sac(lo, hi)
     sejong, sejong_ok = collect_sejong(lo, hi)
     goyang, goyang_ok = collect_goyang(lo, hi)
@@ -984,10 +987,9 @@ def main():
     for p in lotte + sac + sejong + goyang:
         merged[(p["venue"], p["start_date"], norm_title(p["name"]))] = p
 
-    # 롯데 공식 연간 일정을 못 받았을 때만 서울시향 공식 일정으로 보완한다.
+    # 서울시향 홈페이지 보완 수집은 날짜를 잘못 붙이는 문제가 있어 쓰지 않는다
+    # (예: 1/14·15 '영웅'을 1/22로 저장). 롯데 공연은 KOPIS와 이전 공식 수집분으로 본다.
     seoul_phil_found = 0
-    if not lotte:
-        seoul_phil_found = add_seoul_phil_lotte(merged, lo, hi)
 
     # If a venue's primary page failed, retain its previous records.
     # 서울시향 일정을 새로 읽었다면 예전에 저장된 서울시향 일정은 버린다
@@ -1028,10 +1030,9 @@ def main():
     # 롯데·예술의전당 공식 일정을 못 받았으면 (데이터는 이전 것을 유지하되)
     # 실행을 실패로 끝내서 GitHub가 실패 알림 메일을 보내게 한다.
     problems = []
-    if not lotte_ok or not lotte:
-        problems.append(f"롯데콘서트홀 공식 일정 수집 실패 ({len(lotte)}건)")
     if not sejong_ok:
-        problems.append(f"세종문화회관 공식 일정 수집 실패 ({len(sejong)}건)")
+        # GitHub 서버(해외)에서는 세종문화회관 접속이 시간 초과로 막혀 있어 알림 대상에서 뺀다
+        print(f"[WARN] 세종문화회관 공식 일정 수집 실패 ({len(sejong)}건) - 이전 수집분 유지", file=sys.stderr)
     if not sac_ok or not sac:
         problems.append(f"예술의전당 공식 일정 수집 실패 ({len(sac)}건)")
     if not goyang:
