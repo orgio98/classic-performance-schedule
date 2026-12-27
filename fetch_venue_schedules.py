@@ -14,7 +14,12 @@
    - 음악당 공연은 클래식으로 보고, 오페라하우스 공연은 오페라/발레/무용 키워드가
      있는 것만 남긴다.
 
-3) 고양아람누리
+3) 세종문화회관
+   - 공연 목록 페이지가 쓰는 performListData.do(리스트형)를 기간을 넓혀 호출한다.
+     세종문화회관이 붙인 장르(클래식/오페라/무용/합창)를 그대로 쓴다.
+     (사이트가 조회 기간을 1년으로 제한하므로 최대 1년 앞까지)
+
+4) 고양아람누리
    - 공식 공연목록 https://www.artgy.or.kr/PF/PF0201L.aspx
    - 목록 자체의 텍스트를 읽어 아람누리만 추출한다.
    - 상세 페이지를 전부 순회하는 방식은 사용하지 않는다.
@@ -57,6 +62,9 @@ LOTTE_SEARCH_API = LOTTE_BASE + "/product/performance/year/search?q="
 SAC_BASE = "https://www.sac.or.kr"
 SAC_YEAR_AJAX = SAC_BASE + "/site/main/program/schedule_year_ajax"
 SAC_YEAR_PAGE = SAC_BASE + "/site/main/program/schedule_year"
+SEJONG_BASE = "https://www.sejongpac.or.kr"
+SEJONG_LIST_PAGE = SEJONG_BASE + "/portal/performance/performance/performList.do?menuNo=200004"
+SEJONG_LIST_AJAX = SEJONG_BASE + "/portal/performance/performance/performListData.do?viewType=CONTBODY"
 GOYANG_LIST = "https://www.artgy.or.kr/PF/PF0201L.aspx"
 SEOUL_PHIL_HOME = "https://www.seoulphil.or.kr/"
 SEOUL_PHIL_SEASON = "https://www.seoulphil.or.kr/srvc/bbs/1/detail?dynmPstNo=1186"
@@ -301,9 +309,10 @@ def collect_goyang(lo, hi):
     return list(items.values()), bool(success)
 
 
-def http(url, data=None, accept_json=False):
+def http(url, data=None, accept_json=False, extra_headers=None):
     """GET/POST 요청. urllib 실패 시 curl로 한 번 더 시도한다 (Jina 경유 없음)."""
     headers = dict(HEADERS)
+    headers.update(extra_headers or {})
     if accept_json:
         headers["Accept"] = "application/json, text/plain, */*"
         headers["X-Requested-With"] = "XMLHttpRequest"
@@ -320,6 +329,8 @@ def http(url, data=None, accept_json=False):
            "--max-time", str(TIMEOUT), "-sS", "-A", HEADERS["User-Agent"]]
     if accept_json:
         cmd += ["-H", "Accept: application/json", "-H", "X-Requested-With: XMLHttpRequest"]
+    for k, v in (extra_headers or {}).items():
+        cmd += ["-H", f"{k}: {v}"]
     if data is not None:
         for k, v in data.items():
             cmd += ["--data-urlencode", f"{k}={v}"]
@@ -352,6 +363,8 @@ def hall_label(venue, hall):
         return f"예술의전당 [서울] ({h})" if h else "예술의전당"
     if venue == "롯데콘서트홀":
         return f"롯데콘서트홀 ({hall or '롯데콘서트홀'})"
+    if venue == "세종문화회관":
+        return f"세종문화회관 ({hall})" if hall else "세종문화회관"
     return venue
 
 
@@ -482,6 +495,78 @@ def parse_sac_rows(raw):
             "status": clean(status.group(1)) if status else "",
         })
     return rows
+
+
+SEJONG_GENRES = {"클래식": None, "오페라": "오페라", "무용": "발레·무용", "합창": "합창"}
+
+
+def collect_sejong(lo, hi):
+    """세종문화회관 공연 목록 (리스트형). 사이트가 붙인 장르로 클래식 계열만 남긴다."""
+    items = {}
+    today = date.today()
+    sdate = f"{lo[:4]}-{lo[4:6]}-{lo[6:]}"
+    # 사이트가 조회 기간을 1년으로 자르므로 그 안에서 요청한다
+    end = min(datetime.strptime(hi, "%Y%m%d").date(), today + timedelta(days=365))
+    edate = end.isoformat()
+    headers = {"Referer": SEJONG_LIST_PAGE, "X-Requested-With": "XMLHttpRequest",
+               "Accept": "text/html, */*; q=0.01"}
+    seen_pages = 0
+    seen = set()
+    ok = True
+    for page in range(1, 41):
+        form = {"pageIndex": str(page), "menuNo": "200004", "searchPackage": "", "searchSort": "1",
+                "nowCheck": today.isoformat(), "listType": "2", "sdate": sdate, "edate": edate,
+                "searchCnd": "1", "schRange": "on", "searchGenreCdData": "",
+                "searchMtCateCdData": "", "searchWrd": ""}
+        try:
+            raw = http(SEJONG_LIST_AJAX, form, extra_headers=headers)
+        except Exception as e:
+            print(f"[WARN] 세종문화회관 {page}쪽 실패: {e}", file=sys.stderr)
+            ok = False
+            break
+        rows = re.findall(r"<tr>(.*?)</tr>", raw, re.S)
+        new = 0
+        for r in rows:
+            idx = re.search(r"performIdx=(\d+)", r)
+            tds = [clean(re.sub(r"<[^>]+>", " ", td)) for td in re.findall(r"<td[^>]*>(.*?)</td>", r, re.S)]
+            if not idx or len(tds) < 4:
+                continue
+            title_m = re.search(r"<a[^>]*>(.*?)</a>", r, re.S)
+            title = clean(title_m.group(1)) if title_m else tds[0]
+            hall, when, gname = tds[1], tds[2], tds[3]
+            key = f"세종문화회관:{idx.group(1)}"
+            if key in seen:
+                continue
+            seen.add(key)
+            new += 1
+            if gname not in SEJONG_GENRES:
+                continue
+            dates = normalize_date_line(when)
+            if not dates:
+                continue
+            start, end_d = dates[0], dates[-1]
+            if not overlap(start, end_d, lo, hi):
+                continue
+            g = SEJONG_GENRES[gname] or genre(title) or "실내악·독주"
+            if "공연취소" in title.replace(" ", ""):
+                continue
+            link = f"{SEJONG_BASE}/portal/performance/performance/performTicket.do?performIdx={idx.group(1)}&menuNo=200004"
+            item = make_item("세종문화회관", title, start, end_d, link)
+            item["id"] = key
+            item["facility_name"] = hall_label("세종문화회관", hall)
+            item["genre"] = g
+            item["classical_verified"] = True
+            item["booking_links"] = [{"name": "세종문화회관", "url": link}]
+            items[key] = item
+        if not rows:
+            break
+        seen_pages += 1
+        if new == 0:
+            break
+    if seen_pages == 0:
+        ok = False
+    print(f"[세종문화회관] 공식 일정 {len(items)}건 ({seen_pages}쪽, ~{edate})")
+    return list(items.values()), ok
 
 
 def collect_sac(lo, hi):
@@ -893,9 +978,10 @@ def main():
 
     lotte, lotte_ok = collect_lotte_year(lo, hi)
     sac, sac_ok = collect_sac(lo, hi)
+    sejong, sejong_ok = collect_sejong(lo, hi)
     goyang, goyang_ok = collect_goyang(lo, hi)
 
-    for p in lotte + sac + goyang:
+    for p in lotte + sac + sejong + goyang:
         merged[(p["venue"], p["start_date"], norm_title(p["name"]))] = p
 
     # 롯데 공식 연간 일정을 못 받았을 때만 서울시향 공식 일정으로 보완한다.
@@ -914,6 +1000,10 @@ def main():
                 continue
             key = (p["venue"], p["start_date"], norm_title(p["name"]))
             merged.setdefault(key, p)
+    if not sejong_ok:
+        for p in previous:
+            if p.get("venue") == "세종문화회관":
+                merged[(p["venue"], p["start_date"], norm_title(p["name"]))] = p
     if not sac_ok:
         for p in previous:
             if p.get("venue") == "예술의전당":
@@ -940,6 +1030,8 @@ def main():
     problems = []
     if not lotte_ok or not lotte:
         problems.append(f"롯데콘서트홀 공식 일정 수집 실패 ({len(lotte)}건)")
+    if not sejong_ok:
+        problems.append(f"세종문화회관 공식 일정 수집 실패 ({len(sejong)}건)")
     if not sac_ok or not sac:
         problems.append(f"예술의전당 공식 일정 수집 실패 ({len(sac)}건)")
     if not goyang:
@@ -966,6 +1058,7 @@ def main():
             "source_policy": {
                 "lotte": LOTTE_YEAR,
                 "sac": SAC_YEAR_PAGE,
+                "sejong": SEJONG_LIST_PAGE,
                 "goyang": GOYANG_LIST,
                 "seoul_phil_fallback": SEOUL_PHIL_SEASON,
             },
