@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:59:31",
+  "generated_at": "2027-01-02T01:55:01",
   "lookahead_days": 400,
   "source_policy": {
     "lotte": "https://www.lotteconcerthall.com/product/ko/performance/year",
@@ -1479,6 +1479,29 @@
         {
           "name": "예술의전당",
           "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82511"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
+      "id": "예술의전당:SN79135",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (콘서트홀)",
+      "name": "FRIDAY SYMPHONY(2월)",
+      "start_date": "20270226",
+      "end_date": "20270226",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=79135",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=79135"
         }
       ],
       "is_kopis": false,
@@ -3328,6 +3351,29 @@
       "is_kopis": false,
       "classical_verified": true,
       "production_type": "대관"
+    },
+    {
+      "id": "예술의전당:SN79132",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (콘서트홀)",
+      "name": "FRIDAY SYMPHONY(3월)",
+      "start_date": "20270326",
+      "end_date": "20270326",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=79132",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=79132"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
     },
     {
       "id": "예술의전당:SN82296",
@@ -8151,6 +8197,29 @@
       "production_type": "대관"
     },
     {
+      "id": "예술의전당:SN79398",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (콘서트홀)",
+      "name": "FRIDAY SYMPHONY(5월)",
+      "start_date": "20270528",
+      "end_date": "20270528",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=79398",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=79398"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
+    },
+    {
       "id": "예술의전당:SN87257",
       "venue": "예술의전당",
       "facility_name": "예술의전당 [서울] (리사이틀홀)",
@@ -10153,6 +10222,29 @@
       "is_kopis": false,
       "classical_verified": true,
       "production_type": "대관"
+    },
+    {
+      "id": "예술의전당:SN79391",
+      "venue": "예술의전당",
+      "facility_name": "예술의전당 [서울] (콘서트홀)",
+      "name": "FRIDAY SYMPHONY(6월)",
+      "start_date": "20270625",
+      "end_date": "20270625",
+      "specific_dates": [],
+      "time": "",
+      "genre": "오케스트라",
+      "genre_guessed": false,
+      "source": "예술의전당",
+      "source_type": "venue_schedule",
+      "source_url": "https://www.sac.or.kr/site/main/show/show_view?SN=79391",
+      "booking_links": [
+        {
+          "name": "예술의전당",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=79391"
+        }
+      ],
+      "is_kopis": false,
+      "classical_verified": true
     },
     {
       "id": "예술의전당:SN82455",
